@@ -81,8 +81,8 @@ flowchart TB
 
 ### What is already proven (measured, not claimed)
 
-- **Running in production on the free plan.** Three automations — a noon scan, a night scan, and a Wednesday digest (JST) — have run daily since 2026-12-03. Of the 12 daily-scan notifications inspected for 2026-12-06 to 12-13, 10 honestly reported zero candidates and 2 carried real, fully verified deals. The system does not invent sales to fill the page.
-- **Real deals, verified end to end.** Remnant II on Steam at 90% off (score 54.62, deadline read correctly) and an Amazon smart clock at 25% off (score 59.85, same-day deadline) both passed with numeric discount rates confirmed in JPY — no guessing.
+- **Running in production on the free plan.** Three automations — a noon scan, a night scan, and a Wednesday digest (JST) — have run daily since 2026-12-03. The system does not invent sales to fill the page.
+- **Strict, but real deals pass.** The gate is deliberately hard — of 12 daily-scan notifications inspected, 10 honestly reported zero candidates. But it is not so strict that nothing gets through: on the night scan of 2026-12-07 it caught the Amazon Echo Time at 25% off, verified the yen price and the same-day 23:59 deadline on the sales page, and scored it 59.85. Remnant II on Steam at 90% off (score 54.62, deadline read correctly) passed the same way. Both discount rates were confirmed as numbers in JPY — no guessing.
 - **A transparent score.** Every deal is scored 0–100 from reaction volume/naturalness, discount depth, urgency and authenticity, with hard gates (untrusted seller, out of stock, passed deadline, or too much spam signal = 0). The formula is in this repo (`scorer.py`) and reproduces the recorded scores: a worked example at exactly 56.49, and a live AirPods Pro 3 trial at 69.54 (9 replies, 98 quotes, naturalness 0.72, no spam flags, official storefront and deadline confirmed).
 - **Only Grok can be the sensor.** Reading the live, organic reaction layer of X — replies, quotes, how natural the conversation is — is the one stage no other agent in my stack could do. That is why DealProof is built on Grok and only Grok: three Skills (air-scan, deal-check, digest-edit) inside a Project, Automations for the daily rhythm, and a reception Bot as the public front door.
 
@@ -104,5 +104,6 @@ The verification engine is proven on the free plan. What it cannot do yet is bec
 - `scorer.py` — the published scoring formula, deterministic and dependency-free. Run: `python3 scorer.py data/candidates.json out/scored.json`
 - `data/candidates.json` — recorded trial candidates (a worked example and the 2026-12-06 live trial)
 - `out/scored.json` — scored production examples (2026-12-07 and 2026-12-12 night scans)
+- `docs/japan-context.md` — the Japanese shopping context DealProof runs in: the stores that matter, points as part of the price, tax-included yen, and why yen prices need three-step recovery
 
 Public sale information only. No personal data.
