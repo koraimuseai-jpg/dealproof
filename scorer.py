@@ -1,1 +1,96 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZWFsUHJvb2Ygc2NvcmVyIChILUdCLTAyLCBmaW5hbCBmb3JtdWxhKS4KCkRldGVybWluaXN0aWMgc2NvcmluZyBvbmx5LiBJbnB1dDogY2FuZGlkYXRlIHJlY29yZHMgKEpTT04pLgpPdXRwdXQ6IHNjb3JlZCByZWNvcmRzIChKU09OKSB3aXRoIFYsIEQsIFUsIEEsIFNfdG90YWwuCgpGb3JtdWxhOgogIFNfdG90YWwgPSAxMDAgKiBHICogQV9nYXRlZCAqICgwLjQwKlYgKyAwLjM1KkQgKyAwLjI1KlUpCiAgRyA9IDEgb25seSBpZiBzazAyIHZlcmRpY3QgaXMgcGFzcyBBTkQgc3RvY2sgIT0gb3V0X29mX3N0b2NrCiAgICAgIEFORCBkZWFkbGluZSBub3QgcGFzc2VkLCBlbHNlIDAuCiAgQV9nYXRlZCA9IEEgaWYgQSA+PSAwLjUwIGVsc2UgMAogIFYgPSAwLjUwKm1pbigxLCBsbigxK3IpL2xuKDErUl9jYXApKSArIDAuMzAqbWluKDEsIGxuKDErcSkvbG4oMStRX2NhcCkpICsgMC4yMCplCiAgRCA9IG1pbigxLjAsIGRfZWZmLzAuNTAgKyBiX2xvdyk7IGJfbG93ID0gMC4xNSBpZiBoaXN0b3JpY2FsLWxvdyBjbGFzcyBlbHNlIDAuCiAgICAgIElmIGRfZWZmIGlzIG51bGwsIEQgYW5kIFNfdG90YWwgYXJlIG51bGwgKG5ldmVyIGd1ZXNzZWQpLgogIFUgPSAxIC8gKDEgKyBkZWx0YV9oLzQ4LjApOyBkZWFkbGluZSB1bmtub3duIC0+IFUgPSAwLjMwCiAgQSA9IGNfc3RvcmUgKiBtYXgoMC4wLCAxLjAgLSBzdW0ocGVuYWx0aWVzKSkKIiIiCmltcG9ydCBqc29uCmltcG9ydCBtYXRoCmltcG9ydCBzeXMKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgpDQVBTID0gewogICAgInNvZnRfdGVjaCI6ICgxNSwgMjApLAogICAgImRhaWx5X2dvb2RzIjogKDQwLCAzMCksCiAgICAiYXBwbGlhbmNlcyI6ICgyNSwgMjUpLAp9CgpQRU5BTFRJRVMgPSB7CiAgICAiYWZmaWxpYXRlX3B1c2giOiAwLjQwLAogICAgInRlbXBsYXRlX2h5cGUiOiAwLjUwLAogICAgIm5vX29yZ2FuaWNfZGlhbG9ndWUiOiAwLjQwLAogICAgImZha2VfcmVmZXJlbmNlX3ByaWNlIjogMC42MCwKICAgICJib3RfYnVyc3RfcGF0dGVybiI6IDAuNjAsCiAgICAiaGFyc2hfaGlkZGVuX2NvbmRpdGlvbiI6IDAuMjUsCiAgICAic2luZ2xlX3NvdXJjZV91bmNvbmZpcm1lZCI6IDAuMTUsCn0KCgpkZWYgc2NvcmUoYywgbm93PU5vbmUpOgogICAgbm93ID0gbm93IG9yIGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpCiAgICByX2NhcCwgcV9jYXAgPSBDQVBTW2NbImNhdGVnb3J5Il1dCiAgICByLCBxLCBlID0gY1sicmVwbGllcyJdLCBjWyJxdW90ZXMiXSwgY1siZSJdCiAgICB2ID0gKDAuNTAgKiBtaW4oMS4wLCBtYXRoLmxvZygxICsgcikgLyBtYXRoLmxvZygxICsgcl9jYXApKQogICAgICAgICArIDAuMzAgKiBtaW4oMS4wLCBtYXRoLmxvZygxICsgcSkgLyBtYXRoLmxvZygxICsgcV9jYXApKQogICAgICAgICArIDAuMjAgKiBlKQogICAgaWYgYy5nZXQoImRfZWZmIikgaXMgTm9uZToKICAgICAgICBkID0gTm9uZQogICAgZWxzZToKICAgICAgICBiX2xvdyA9IDAuMTUgaWYgYy5nZXQoImhpc3RvcmljYWxfbG93IikgZWxzZSAwLjAKICAgICAgICBkID0gbWluKDEuMCwgY1siZF9lZmYiXSAvIDAuNTAgKyBiX2xvdykKICAgIGRlYWRsaW5lID0gYy5nZXQoImRlYWRsaW5lX2pzdCIpCiAgICBpZiBkZWFkbGluZToKICAgICAgICBkdCA9IGRhdGV0aW1lLmZyb21pc29mb3JtYXQoZGVhZGxpbmUpLnJlcGxhY2UoCiAgICAgICAgICAgIHR6aW5mbz10aW1lem9uZS51dGMpIGlmICIrIiBub3QgaW4gZGVhZGxpbmUgZWxzZSBkYXRldGltZS5mcm9taXNvZm9ybWF0KGRlYWRsaW5lKQogICAgICAgIGRlbHRhX2ggPSAoZHQgLSBub3cpLnRvdGFsX3NlY29uZHMoKSAvIDM2MDAuMAogICAgICAgIHUgPSAxLjAgLyAoMS4wICsgZGVsdGFfaCAvIDQ4LjApIGlmIGRlbHRhX2ggPj0gMCBlbHNlIDAuMAogICAgICAgIGRlYWRsaW5lX3Bhc3NlZCA9IGRlbHRhX2ggPCAwCiAgICBlbGlmIGMuZ2V0KCJkZWx0YV9oIikgaXMgbm90IE5vbmU6CiAgICAgICAgZGVsdGFfaCA9IGNbImRlbHRhX2giXQogICAgICAgIHUgPSAxLjAgLyAoMS4wICsgZGVsdGFfaCAvIDQ4LjApCiAgICAgICAgZGVhZGxpbmVfcGFzc2VkID0gRmFsc2UKICAgIGVsc2U6CiAgICAgICAgdSA9IDAuMzAKICAgICAgICBkZWFkbGluZV9wYXNzZWQgPSBGYWxzZQogICAgcGVuYWx0aWVzID0gW1BFTkFMVElFU1tmXSBmb3IgZiBpbiBjLmdldCgic3BhbV9mbGFncyIsIFtdKSBpZiBmICE9ICJub25lIl0KICAgIGEgPSBjWyJjX3N0b3JlIl0gKiBtYXgoMC4wLCAxLjAgLSBzdW0ocGVuYWx0aWVzKSkKICAgIGcgPSAxIGlmIChjLmdldCgidmVyZGljdCIpID09ICJwYXNzIiBhbmQgYy5nZXQoInN0b2NrIikgIT0gIm91dF9vZl9zdG9jayIKICAgICAgICAgICAgICBhbmQgbm90IGRlYWRsaW5lX3Bhc3NlZCkgZWxzZSAwCiAgICBhX2dhdGVkID0gYSBpZiBhID49IDAuNTAgZWxzZSAwLjAKICAgIHNfdG90YWwgPSBOb25lCiAgICBpZiBkIGlzIG5vdCBOb25lOgogICAgICAgIHNfdG90YWwgPSByb3VuZCgxMDAgKiBnICogYV9nYXRlZCAqICgwLjQwICogdiArIDAuMzUgKiBkICsgMC4yNSAqIHUpLCAyKQogICAgcmV0dXJuIHsKICAgICAgICAibmFtZSI6IGNbIm5hbWUiXSwgImNhdGVnb3J5IjogY1siY2F0ZWdvcnkiXSwKICAgICAgICAiViI6IHJvdW5kKHYsIDQpLCAiRCI6IChyb3VuZChkLCA0KSBpZiBkIGlzIG5vdCBOb25lIGVsc2UgTm9uZSksCiAgICAgICAgIlUiOiByb3VuZCh1LCA0KSwgIkEiOiByb3VuZChhLCA0KSwgIkciOiBnLCAiU190b3RhbCI6IHNfdG90YWwsCiAgICB9CgoKZGVmIG1haW4oKToKICAgIHNyYyA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgImRhdGEvY2FuZGlkYXRlcy5qc29uIgogICAgZHN0ID0gc3lzLmFyZ3ZbMl0gaWYgbGVuKHN5cy5hcmd2KSA+IDIgZWxzZSAib3V0L3Njb3JlZC5qc29uIgogICAgd2l0aCBvcGVuKHNyYywgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBjYW5kaWRhdGVzID0ganNvbi5sb2FkKGYpCiAgICBzY29yZWQgPSBbc2NvcmUoYykgZm9yIGMgaW4gY2FuZGlkYXRlc10KICAgIHNjb3JlZC5zb3J0KGtleT1sYW1iZGEgeDogKHhbIlNfdG90YWwiXSBpcyBub3QgTm9uZSwgeFsiU190b3RhbCJdIG9yIDApLAogICAgICAgICAgICAgICAgcmV2ZXJzZT1UcnVlKQogICAgd2l0aCBvcGVuKGRzdCwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGpzb24uZHVtcChzY29yZWQsIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCiAgICBmb3IgcyBpbiBzY29yZWQ6CiAgICAgICAgcHJpbnQocykKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""DealProof scorer (H-GB-02, final formula).
+
+Deterministic scoring only. Input: candidate records (JSON).
+Output: scored records (JSON) with V, D, U, A, S_total.
+
+Formula:
+  S_total = 100 * G * A_gated * (0.40*V + 0.35*D + 0.25*U)
+  G = 1 only if sk02 verdict is pass AND stock != out_of_stock
+      AND deadline not passed, else 0.
+  A_gated = A if A >= 0.50 else 0
+  V = 0.50*min(1, ln(1+r)/ln(1+R_cap)) + 0.30*min(1, ln(1+q)/ln(1+Q_cap)) + 0.20*e
+  D = min(1.0, d_eff/0.50 + b_low); b_low = 0.15 if historical-low class else 0.
+      If d_eff is null, D and S_total are null (never guessed).
+  U = 1 / (1 + delta_h/48.0); deadline unknown -> U = 0.30
+  A = c_store * max(0.0, 1.0 - sum(penalties))
+"""
+import json
+import math
+import sys
+from datetime import datetime, timezone
+
+CAPS = {
+    "soft_tech": (15, 20),
+    "daily_goods": (40, 30),
+    "appliances": (25, 25),
+}
+
+PENALTIES = {
+    "affiliate_push": 0.40,
+    "template_hype": 0.50,
+    "no_organic_dialogue": 0.40,
+    "fake_reference_price": 0.60,
+    "bot_burst_pattern": 0.60,
+    "harsh_hidden_condition": 0.25,
+    "single_source_unconfirmed": 0.15,
+}
+
+
+def score(c, now=None):
+    now = now or datetime.now(timezone.utc)
+    r_cap, q_cap = CAPS[c["category"]]
+    r, q, e = c["replies"], c["quotes"], c["e"]
+    v = (0.50 * min(1.0, math.log(1 + r) / math.log(1 + r_cap))
+         + 0.30 * min(1.0, math.log(1 + q) / math.log(1 + q_cap))
+         + 0.20 * e)
+    if c.get("d_eff") is None:
+        d = None
+    else:
+        b_low = 0.15 if c.get("historical_low") else 0.0
+        d = min(1.0, c["d_eff"] / 0.50 + b_low)
+    deadline = c.get("deadline_jst")
+    if deadline:
+        dt = datetime.fromisoformat(deadline).replace(
+            tzinfo=timezone.utc) if "+" not in deadline else datetime.fromisoformat(deadline)
+        delta_h = (dt - now).total_seconds() / 3600.0
+        u = 1.0 / (1.0 + delta_h / 48.0) if delta_h >= 0 else 0.0
+        deadline_passed = delta_h < 0
+    elif c.get("delta_h") is not None:
+        delta_h = c["delta_h"]
+        u = 1.0 / (1.0 + delta_h / 48.0)
+        deadline_passed = False
+    else:
+        u = 0.30
+        deadline_passed = False
+    penalties = [PENALTIES[f] for f in c.get("spam_flags", []) if f != "none"]
+    a = c["c_store"] * max(0.0, 1.0 - sum(penalties))
+    g = 1 if (c.get("verdict") == "pass" and c.get("stock") != "out_of_stock"
+              and not deadline_passed) else 0
+    a_gated = a if a >= 0.50 else 0.0
+    s_total = None
+    if d is not None:
+        s_total = round(100 * g * a_gated * (0.40 * v + 0.35 * d + 0.25 * u), 2)
+    return {
+        "name": c["name"], "category": c["category"],
+        "V": round(v, 4), "D": (round(d, 4) if d is not None else None),
+        "U": round(u, 4), "A": round(a, 4), "G": g, "S_total": s_total,
+    }
+
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else "data/candidates.json"
+    dst = sys.argv[2] if len(sys.argv) > 2 else "out/scored.json"
+    with open(src, encoding="utf-8") as f:
+        candidates = json.load(f)
+    scored = [score(c) for c in candidates]
+    scored.sort(key=lambda x: (x["S_total"] is not None, x["S_total"] or 0),
+                reverse=True)
+    with open(dst, "w", encoding="utf-8") as f:
+        json.dump(scored, f, ensure_ascii=False, indent=2)
+    for s in scored:
+        print(s)
+
+
+if __name__ == "__main__":
+    main()
