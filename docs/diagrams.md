@@ -1,1 +1,76 @@
-IyBEZWFsUHJvb2YgZGlhZ3JhbXMKCiMjIEhvdyBpdCBydW5zCgpUd28gZW50cmllcyDigJQgdGhlIHR3aWNlLWRhaWx5IGF1dG9tYXRpb25zIGFuZCBhIGNvbnN1bHRhdGlvbiBhdCB0aGUgcmVjZXB0aW9uIGJvdCDigJQgbWVyZ2UgaW5zaWRlIHRoZSBQcm9qZWN0LCB3aGVyZSB0aGUgc2FtZSB0d28gU2tpbGxzIGFsd2F5cyBydW4gaW4gb3JkZXI6IGFpci1zY2FuIGZpcnN0LCBkZWFsLWNoZWNrIHNlY29uZC4gSWYgbm90aGluZyBzdXJ2aXZlcywgdGhlIHJ1biBlbmRzIHdpdGggYW4gaG9uZXN0ICJubyBxdWFsaWZ5aW5nIGNhbmRpZGF0ZXMiLgoKYGBgbWVybWFpZApmbG93Y2hhcnQgVEIKICAgIEFbIkVudHJ5IEEgLSBBdXRvbWF0aW9uczogc2NhbiBYIHR3aWNlIGEgZGF5LCBub29uIGFuZCBuaWdodCJdCiAgICBCWyJFbnRyeSBCIC0gQXNrIHRoZSByZWNlcHRpb24gYm90Il0KICAgIEJPVFsiUmVjZXB0aW9uIGJvdDogaGVhcnMgdGhlIHJlcXVlc3QgYW5kIHNoYXBlcyBhIGNvbnN1bHRhdGlvbiBtZW1vIC0gcmVjZXB0aW9uIG9ubHksIG5vIGludmVzdGlnYXRpb24iXQogICAgTUVNT1siQ29uc3VsdGF0aW9uIG1lbW8iXQogICAgUFJPSlsiRGVhbFByb29mIFByb2plY3Q6IHBhc3RlIHRoZSBtZW1vIGludG8gYSBuZXcgY2hhdCJdCiAgICBSVUxFU1siUHJvamVjdCBpbnN0cnVjdGlvbnM6IHJvdXRlIHRoZSB3b3JrLCBzazAxIHRoZW4gc2swMiJdCiAgICBNRVJHRVsiQm90aCBlbnRyaWVzIG1lcmdlIGluIHRoZSBQcm9qZWN0Il0KICAgIFMxWyJzazAxIGFpci1zY2FuOiBjb2xsZWN0IGNhbmRpZGF0ZXMgZnJvbSBsaXZlIHJlYWN0aW9ucyBvbiBYLCBkcm9wIGFmZmlsaWF0ZSBwb3N0cywgdGVtcGxhdGVzIGFuZCBib3RzIl0KICAgIEQxeyJBbnkgY2FuZGlkYXRlcyBsZWZ0PyJ9CiAgICBOT05FWyJObyBxdWFsaWZ5aW5nIGNhbmRpZGF0ZXMgLSBzdGF0ZWQgaG9uZXN0bHksIHJ1biBlbmRzIl0KICAgIFMyWyJzazAyIGRlYWwtY2hlY2s6IHZlcmlmeSBwcmljZSwgZGlzY291bnQgcmF0ZSwgZGVhZGxpbmUgYW5kIHN0b2NrIG9uIHRoZSByZWFsIHNhbGVzIHBhZ2UiXQogICAgSlBZWyJKUFkgcHJpY2UgcmVjb3ZlcnkgaW4gMyBzdGVwczogcHJpY2UtaGlzdG9yeSBzZXJ2aWNlLCBKYXBhbmVzZSBzdG9yZWZyb250cywgSmFwYW5lc2Ugc2FsZSBhcnRpY2xlcyJdCiAgICBEMnsiRGlzY291bnQgcmF0ZSBjb25maXJtZWQgYXMgYSBudW1iZXI/In0KICAgIE5PU0NPUkVbIk5vIHNjb3JlIC0gYSBudW1iZXIgaXMgbmV2ZXIgZ3Vlc3NlZCJdCiAgICBHQVRFeyJHYXRlOiB2ZXJpZmllZCBkZWFsLCBpbiBzdG9jaywgaW4gdGltZSwgYXV0aGVudGljaXR5IDAuNTAgb3IgbW9yZSJ9CiAgICBaRVJPWyJTY29yZSAwIl0KICAgIFNDT1JFWyJTY29yZTogMCB0byAxMDAgYnkgdGhlIHB1Ymxpc2hlZCBmb3JtdWxhIl0KICAgIE5PVElGWVsiTm90aWZpY2F0aW9uOiByZXN1bHRzIGFycml2ZSBieSBlbWFpbCBhbmQgaW4gdGhlIGFwcCJdCiAgICBTM1sic2swMyBkaWdlc3QtZWRpdDogV2VkbmVzZGF5IGRpZ2VzdCwgc2xpZGVzIGFuZCBNYXJrZG93biJdCiAgICBBIC0tPiBNRVJHRQogICAgQiAtLT4gQk9UIC0tPiBNRU1PIC0tPiBQUk9KIC0tPiBSVUxFUyAtLT4gTUVSR0UKICAgIE1FUkdFIC0tPiBTMSAtLT4gRDEKICAgIEQxIC0tPnxub25lfCBOT05FCiAgICBEMSAtLT58eWVzfCBTMgogICAgUzIgLS0+IEpQWSAtLT4gRDIKICAgIEQyIC0tPnxub3wgTk9TQ09SRQogICAgRDIgLS0+fHllc3wgR0FURQogICAgR0FURSAtLT58ZmFpbHwgWkVSTwogICAgR0FURSAtLT58cGFzc3wgU0NPUkUKICAgIFNDT1JFIC0tPiBOT1RJRlkKICAgIFNDT1JFIC0tPiBTMwpgYGAKCiMjIFNldHVwCgpFdmVyeXRoaW5nIGlzIHNldCB1cCBpbnNpZGUgdGhlIGZyZWUgUEMgR3JvayBhcHA6IG9uZSBQcm9qZWN0LCB0aHJlZSBTa2lsbHMsIG9uZSByZWNlcHRpb24gYm90LCB0aHJlZSBhdXRvbWF0aW9ucy4gVGhlIGxlZnQgbGFuZSBpcyB3aGF0IHRoZSB1c2VyIGRvZXM7IHRoZSByaWdodCBsYW5lIGlzIHdoYXQgR3JvayBkb2VzIHdpdGggaXQuCgpgYGBtZXJtYWlkCmZsb3djaGFydCBUQgogICAgc3ViZ3JhcGggVVNFUlsiWW91IGRvIl0KICAgICAgICBVMFsiU3RlcCAwIC0gQ3JlYXRlIG9uZSBkZWRpY2F0ZWQgRGVhbFByb29mIFByb2plY3QiXQogICAgICAgIFUxWyJTdGVwIDEgLSBQYXN0ZSB0aGUgUHJvamVjdCBpbnN0cnVjdGlvbnMgYW5kIHNhdmUiXQogICAgICAgIFUyWyJTdGVwIDIgLSBSZWdpc3RlciB0aGUgdGhyZWUgU2tpbGxzLCBmdWxsIHRleHQgcGFzdGVkIl0KICAgICAgICBVM1siU3RlcCAzIC0gU2VuZCBvbmUgdGVzdCBjb25zdWx0YXRpb24gaW4gYSBuZXcgUHJvamVjdCBjaGF0Il0KICAgICAgICBVNFsiU3RlcCA0IC0gQ3JlYXRlIG9uZSByZWNlcHRpb24gYm90LCBwYXN0ZSBpdHMgZGVzY3JpcHRpb24iXQogICAgICAgIFU1WyJTdGVwIDUgLSBDcmVhdGUgdGhlIHRocmVlIGF1dG9tYXRpb25zIl0KICAgICAgICBVNlsiU3RlcCA2IC0gUnVuIG9uZSBmdWxsIGxvb3A6IGJvdCwgbWVtbywgc2NhbiwgY2hlY2ssIGRpZ2VzdCJdCiAgICAgICAgVTAgLS0+IFUxIC0tPiBVMiAtLT4gVTMgLS0+IFU0IC0tPiBVNSAtLT4gVTYKICAgIGVuZAogICAgc3ViZ3JhcGggR1JPS1siR3JvayBkb2VzIl0KICAgICAgICBHMFsiVGhlIFByb2plY3QgYmVjb21lcyB0aGUgd29ya3NwYWNlIGZvciBhbGwgY2hlY2tzIl0KICAgICAgICBHMVsiUm91dGVzIGV2ZXJ5IG1lbW8gaW4gb3JkZXI6IHNrMDEgYWlyLXNjYW4sIHRoZW4gc2swMiBkZWFsLWNoZWNrIl0KICAgICAgICBHMlsic2swMSBhaXItc2Nhbiwgc2swMiBkZWFsLWNoZWNrLCBzazAzIGRpZ2VzdC1lZGl0Il0KICAgICAgICBHM1siU2NhbnMgWCBhbmQgdmVyaWZpZXMgb24gc2FsZXMgcGFnZXMgLSBvciByZXBvcnRzIG5vIHF1YWxpZnlpbmcgY2FuZGlkYXRlcyJdCiAgICAgICAgRzRbIlJlY2VwdGlvbiBvbmx5OiBzaGFwZXMgY29uc3VsdGF0aW9ucyBpbnRvIG1lbW9zLCBuZXZlciBpbnZlc3RpZ2F0ZXMiXQogICAgICAgIEc1WyJOb29uIHNjYW4sIG5pZ2h0IHNjYW4sIFdlZG5lc2RheSBkaWdlc3QgLSBpbnN0cnVjdGlvbnMgYXJlIHNlbGYtY29udGFpbmVkIl0KICAgICAgICBHNlsiU2NvcmVzIGFuZCBhIGRpZ2VzdCBjb21lIG91dCwgc28gdGhlIGxvb3AgaXMgcHJvdmVuIl0KICAgICAgICBHMCAtLT4gRzEgLS0+IEcyIC0tPiBHMyAtLT4gRzQgLS0+IEc1IC0tPiBHNgogICAgZW5kCiAgICBVMCAtLi0+IEcwCiAgICBVMSAtLi0+IEcxCiAgICBVMiAtLi0+IEcyCiAgICBVMyAtLi0+IEczCiAgICBVNCAtLi0+IEc0CiAgICBVNSAtLi0+IEc1CiAgICBVNiAtLi0+IEc2CiAgICBVNiAtLT4gRE9ORVsiU2V0dXAgY29tcGxldGUiXQpgYGAK
+# DealProof diagrams
+
+## How it runs
+
+Two entries — the twice-daily automations and a consultation at the reception bot — merge inside the Project, where the same two Skills always run in order: air-scan first, deal-check second. If nothing survives, the run ends with an honest "no qualifying candidates".
+
+```mermaid
+flowchart TB
+    A["Entry A - Automations: scan X twice a day, noon and night"]
+    B["Entry B - Ask the reception bot"]
+    BOT["Reception bot: hears the request and shapes a consultation memo - reception only, no investigation"]
+    MEMO["Consultation memo"]
+    PROJ["DealProof Project: paste the memo into a new chat"]
+    RULES["Project instructions: route the work, sk01 then sk02"]
+    MERGE["Both entries merge in the Project"]
+    S1["sk01 air-scan: collect candidates from live reactions on X, drop affiliate posts, templates and bots"]
+    D1{"Any candidates left?"}
+    NONE["No qualifying candidates - stated honestly, run ends"]
+    S2["sk02 deal-check: verify price, discount rate, deadline and stock on the real sales page"]
+    JPY["JPY price recovery in 3 steps: price-history service, Japanese storefronts, Japanese sale articles"]
+    D2{"Discount rate confirmed as a number?"}
+    NOSCORE["No score - a number is never guessed"]
+    GATE{"Gate: verified deal, in stock, in time, authenticity 0.50 or more"}
+    ZERO["Score 0"]
+    SCORE["Score: 0 to 100 by the published formula"]
+    NOTIFY["Notification: results arrive by email and in the app"]
+    S3["sk03 digest-edit: Wednesday digest, slides and Markdown"]
+    A --> MERGE
+    B --> BOT --> MEMO --> PROJ --> RULES --> MERGE
+    MERGE --> S1 --> D1
+    D1 -->|none| NONE
+    D1 -->|yes| S2
+    S2 --> JPY --> D2
+    D2 -->|no| NOSCORE
+    D2 -->|yes| GATE
+    GATE -->|fail| ZERO
+    GATE -->|pass| SCORE
+    SCORE --> NOTIFY
+    SCORE --> S3
+```
+
+## Setup
+
+Everything is set up inside the free PC Grok app: one Project, three Skills, one reception bot, three automations. The left lane is what the user does; the right lane is what Grok does with it.
+
+```mermaid
+flowchart TB
+    subgraph USER["You do"]
+        U0["Step 0 - Create one dedicated DealProof Project"]
+        U1["Step 1 - Paste the Project instructions and save"]
+        U2["Step 2 - Register the three Skills, full text pasted"]
+        U3["Step 3 - Send one test consultation in a new Project chat"]
+        U4["Step 4 - Create one reception bot, paste its description"]
+        U5["Step 5 - Create the three automations"]
+        U6["Step 6 - Run one full loop: bot, memo, scan, check, digest"]
+        U0 --> U1 --> U2 --> U3 --> U4 --> U5 --> U6
+    end
+    subgraph GROK["Grok does"]
+        G0["The Project becomes the workspace for all checks"]
+        G1["Routes every memo in order: sk01 air-scan, then sk02 deal-check"]
+        G2["sk01 air-scan, sk02 deal-check, sk03 digest-edit"]
+        G3["Scans X and verifies on sales pages - or reports no qualifying candidates"]
+        G4["Reception only: shapes consultations into memos, never investigates"]
+        G5["Noon scan, night scan, Wednesday digest - instructions are self-contained"]
+        G6["Scores and a digest come out, so the loop is proven"]
+        G0 --> G1 --> G2 --> G3 --> G4 --> G5 --> G6
+    end
+    U0 -.-> G0
+    U1 -.-> G1
+    U2 -.-> G2
+    U3 -.-> G3
+    U4 -.-> G4
+    U5 -.-> G5
+    U6 -.-> G6
+    U6 --> DONE["Setup complete"]
+```
