@@ -1,1 +1,22 @@
-WwogIHsKICAgICJuYW1lIjogIkFtYXpvbiBFY2hvIFRpbWUg4oCUIHByb2R1Y3Rpb24gbmlnaHQgc2NhbiAyMDI2LTEyLTA3IiwKICAgICJjYXRlZ29yeSI6ICJzb2Z0X3RlY2giLAogICAgIlYiOiAwLjMzNDEsCiAgICAiRCI6IDAuNjUsCiAgICAiVSI6IDAuOTQ5NiwKICAgICJBIjogMS4wLAogICAgIkciOiAxLAogICAgIlNfdG90YWwiOiA1OS44NQogIH0sCiAgewogICAgIm5hbWUiOiAiUmVtbmFudCBJSSAoU3RhbmRhcmQgRWRpdGlvbikg4oCUIHByb2R1Y3Rpb24gbmlnaHQgc2NhbiAyMDI2LTEyLTEyIiwKICAgICJjYXRlZ29yeSI6ICJzb2Z0X3RlY2giLAogICAgIlYiOiAwLjMxNDYsCiAgICAiRCI6IDEuMCwKICAgICJVIjogMC4yODEzLAogICAgIkEiOiAxLjAsCiAgICAiRyI6IDEsCiAgICAiU190b3RhbCI6IDU0LjYyCiAgfQpd
+[
+  {
+    "name": "Amazon Echo Time — production night scan 2026-12-07",
+    "category": "soft_tech",
+    "V": 0.3341,
+    "D": 0.65,
+    "U": 0.9496,
+    "A": 1.0,
+    "G": 1,
+    "S_total": 59.85
+  },
+  {
+    "name": "Remnant II (Standard Edition) — production night scan 2026-12-12",
+    "category": "soft_tech",
+    "V": 0.3146,
+    "D": 1.0,
+    "U": 0.2813,
+    "A": 1.0,
+    "G": 1,
+    "S_total": 54.62
+  }
+]
