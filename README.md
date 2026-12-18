@@ -1,1 +1,108 @@
-IyBEZWFsUHJvb2Yg4oCUIHByb29mLCBub3QgaHlwZSwgZm9yIHJlYWwgc2FsZXMKCioqRGVhbFByb29mIGlzIGEgd29ya2luZyBzYWxlLXZlcmlmaWNhdGlvbiBzeXN0ZW0gdGhhdCBydW5zIGVudGlyZWx5IGluc2lkZSB0aGUgZnJlZSBQQyBHcm9rIGFwcC4qKiBJdCByZWFkcyB0aGUgbGl2ZSAiYWlyIiBvbiBYIOKAlCBvcmdhbmljIHJlcGxpZXMgYW5kIHF1b3RlcyBmcm9tIHJlYWwgc2hvcHBlcnMg4oCUIHRocm93cyBvdXQgYWZmaWxpYXRlIHB1c2hlcywgZGVhbCBib3RzLCByZXNhbGUgYmFpdCBhbmQgZW5nYWdlbWVudCBmYXJtaW5nLCB0aGVuIHZlcmlmaWVzIGV2ZXJ5IHN1cnZpdmluZyBjYW5kaWRhdGUgYWdhaW5zdCB0aGUgYWN0dWFsIHNhbGVzIHBhZ2UgKG9mZmljaWFsIHN0b3JlLCByZWFsIGRpc2NvdW50IHJhdGUsIGRlYWRsaW5lLCBzdG9jaykgYmVmb3JlIHNjb3JpbmcgaXQgd2l0aCBhIHB1Ymxpc2hlZCBmb3JtdWxhLiAqKldoZW4gbm90aGluZyBwYXNzZXMsIGl0IHNheXMgc28uKiogQW4gaG9uZXN0ICJubyBjYW5kaWRhdGVzIiBpcyB0aGUgcHJvZHVjdCdzIHNpZ25hdHVyZSwgbm90IGEgZmFpbHVyZS4KCkJ1aWx0IGJ5IGEgbm9uLXRlY2huaWNhbCBpbmRpdmlkdWFsIHdobyBkZXNpZ25zIHN5c3RlbXMgd2l0aCBBSSBhbmQgdmVyaWZpZXMgd2hhdCB0aGUgQUkgcHJvZHVjZXMuIFB1YmxpYyBzYWxlIGluZm9ybWF0aW9uIG9ubHk7IG5vIHBlcnNvbmFsIGRhdGEsIGV2ZXIuCgojIyBIb3cgaXQgcnVucwoKVHdvIGVudHJpZXMg4oCUIHRoZSB0d2ljZS1kYWlseSBhdXRvbWF0aW9ucyBhbmQgYSBjb25zdWx0YXRpb24gYXQgdGhlIHJlY2VwdGlvbiBib3Qg4oCUIG1lcmdlIGluc2lkZSB0aGUgUHJvamVjdCwgd2hlcmUgdGhlIHNhbWUgdHdvIFNraWxscyBhbHdheXMgcnVuIGluIG9yZGVyOiBhaXItc2NhbiBmaXJzdCwgZGVhbC1jaGVjayBzZWNvbmQuIElmIG5vdGhpbmcgc3Vydml2ZXMsIHRoZSBydW4gZW5kcyB3aXRoIGFuIGhvbmVzdCAibm8gcXVhbGlmeWluZyBjYW5kaWRhdGVzIi4KCmBgYG1lcm1haWQKZmxvd2NoYXJ0IFRCCiAgICBBWyJFbnRyeSBBIC0gQXV0b21hdGlvbnM6IHNjYW4gWCB0d2ljZSBhIGRheSwgbm9vbiBhbmQgbmlnaHQiXQogICAgQlsiRW50cnkgQiAtIEFzayB0aGUgcmVjZXB0aW9uIGJvdCJdCiAgICBCT1RbIlJlY2VwdGlvbiBib3Q6IGhlYXJzIHRoZSByZXF1ZXN0IGFuZCBzaGFwZXMgYSBjb25zdWx0YXRpb24gbWVtbyAtIHJlY2VwdGlvbiBvbmx5LCBubyBpbnZlc3RpZ2F0aW9uIl0KICAgIE1FTU9bIkNvbnN1bHRhdGlvbiBtZW1vIl0KICAgIFBST0pbIkRlYWxQcm9vZiBQcm9qZWN0OiBwYXN0ZSB0aGUgbWVtbyBpbnRvIGEgbmV3IGNoYXQiXQogICAgUlVMRVNbIlByb2plY3QgaW5zdHJ1Y3Rpb25zOiByb3V0ZSB0aGUgd29yaywgc2swMSB0aGVuIHNrMDIiXQogICAgTUVSR0VbIkJvdGggZW50cmllcyBtZXJnZSBpbiB0aGUgUHJvamVjdCJdCiAgICBTMVsic2swMSBhaXItc2NhbjogY29sbGVjdCBjYW5kaWRhdGVzIGZyb20gbGl2ZSByZWFjdGlvbnMgb24gWCwgZHJvcCBhZmZpbGlhdGUgcG9zdHMsIHRlbXBsYXRlcyBhbmQgYm90cyJdCiAgICBEMXsiQW55IGNhbmRpZGF0ZXMgbGVmdD8ifQogICAgTk9ORVsiTm8gcXVhbGlmeWluZyBjYW5kaWRhdGVzIC0gc3RhdGVkIGhvbmVzdGx5LCBydW4gZW5kcyJdCiAgICBTMlsic2swMiBkZWFsLWNoZWNrOiB2ZXJpZnkgcHJpY2UsIGRpc2NvdW50IHJhdGUsIGRlYWRsaW5lIGFuZCBzdG9jayBvbiB0aGUgcmVhbCBzYWxlcyBwYWdlIl0KICAgIEpQWVsiSlBZIHByaWNlIHJlY292ZXJ5IGluIDMgc3RlcHM6IHByaWNlLWhpc3Rvcnkgc2VydmljZSwgSmFwYW5lc2Ugc3RvcmVmcm9udHMsIEphcGFuZXNlIHNhbGUgYXJ0aWNsZXMiXQogICAgRDJ7IkRpc2NvdW50IHJhdGUgY29uZmlybWVkIGFzIGEgbnVtYmVyPyJ9CiAgICBOT1NDT1JFWyJObyBzY29yZSAtIGEgbnVtYmVyIGlzIG5ldmVyIGd1ZXNzZWQiXQogICAgR0FURXsiR2F0ZTogdmVyaWZpZWQgZGVhbCwgaW4gc3RvY2ssIGluIHRpbWUsIGF1dGhlbnRpY2l0eSAwLjUwIG9yIG1vcmUifQogICAgWkVST1siU2NvcmUgMCJdCiAgICBTQ09SRVsiU2NvcmU6IDAgdG8gMTAwIGJ5IHRoZSBwdWJsaXNoZWQgZm9ybXVsYSJdCiAgICBOT1RJRllbIk5vdGlmaWNhdGlvbjogcmVzdWx0cyBhcnJpdmUgYnkgZW1haWwgYW5kIGluIHRoZSBhcHAiXQogICAgUzNbInNrMDMgZGlnZXN0LWVkaXQ6IFdlZG5lc2RheSBkaWdlc3QsIHNsaWRlcyBhbmQgTWFya2Rvd24iXQogICAgQSAtLT4gTUVSR0UKICAgIEIgLS0+IEJPVCAtLT4gTUVNTyAtLT4gUFJPSiAtLT4gUlVMRVMgLS0+IE1FUkdFCiAgICBNRVJHRSAtLT4gUzEgLS0+IEQxCiAgICBEMSAtLT58bm9uZXwgTk9ORQogICAgRDEgLS0+fHllc3wgUzIKICAgIFMyIC0tPiBKUFkgLS0+IEQyCiAgICBEMiAtLT58bm98IE5PU0NPUkUKICAgIEQyIC0tPnx5ZXN8IEdBVEUKICAgIEdBVEUgLS0+fGZhaWx8IFpFUk8KICAgIEdBVEUgLS0+fHBhc3N8IFNDT1JFCiAgICBTQ09SRSAtLT4gTk9USUZZCiAgICBTQ09SRSAtLT4gUzMKYGBgCgojIyBTZXR1cAoKRXZlcnl0aGluZyBpcyBzZXQgdXAgaW5zaWRlIHRoZSBmcmVlIFBDIEdyb2sgYXBwOiBvbmUgUHJvamVjdCwgdGhyZWUgU2tpbGxzLCBvbmUgcmVjZXB0aW9uIGJvdCwgdGhyZWUgYXV0b21hdGlvbnMuIFRoZSBsZWZ0IGxhbmUgaXMgd2hhdCB0aGUgdXNlciBkb2VzOyB0aGUgcmlnaHQgbGFuZSBpcyB3aGF0IEdyb2sgZG9lcyB3aXRoIGl0LgoKYGBgbWVybWFpZApmbG93Y2hhcnQgVEIKICAgIHN1YmdyYXBoIFVTRVJbIllvdSBkbyJdCiAgICAgICAgVTBbIlN0ZXAgMCAtIENyZWF0ZSBvbmUgZGVkaWNhdGVkIERlYWxQcm9vZiBQcm9qZWN0Il0KICAgICAgICBVMVsiU3RlcCAxIC0gUGFzdGUgdGhlIFByb2plY3QgaW5zdHJ1Y3Rpb25zIGFuZCBzYXZlIl0KICAgICAgICBVMlsiU3RlcCAyIC0gUmVnaXN0ZXIgdGhlIHRocmVlIFNraWxscywgZnVsbCB0ZXh0IHBhc3RlZCJdCiAgICAgICAgVTNbIlN0ZXAgMyAtIFNlbmQgb25lIHRlc3QgY29uc3VsdGF0aW9uIGluIGEgbmV3IFByb2plY3QgY2hhdCJdCiAgICAgICAgVTRbIlN0ZXAgNCAtIENyZWF0ZSBvbmUgcmVjZXB0aW9uIGJvdCwgcGFzdGUgaXRzIGRlc2NyaXB0aW9uIl0KICAgICAgICBVNVsiU3RlcCA1IC0gQ3JlYXRlIHRoZSB0aHJlZSBhdXRvbWF0aW9ucyJdCiAgICAgICAgVTZbIlN0ZXAgNiAtIFJ1biBvbmUgZnVsbCBsb29wOiBib3QsIG1lbW8sIHNjYW4sIGNoZWNrLCBkaWdlc3QiXQogICAgICAgIFUwIC0tPiBVMSAtLT4gVTIgLS0+IFUzIC0tPiBVNCAtLT4gVTUgLS0+IFU2CiAgICBlbmQKICAgIHN1YmdyYXBoIEdST0tbIkdyb2sgZG9lcyJdCiAgICAgICAgRzBbIlRoZSBQcm9qZWN0IGJlY29tZXMgdGhlIHdvcmtzcGFjZSBmb3IgYWxsIGNoZWNrcyJdCiAgICAgICAgRzFbIlJvdXRlcyBldmVyeSBtZW1vIGluIG9yZGVyOiBzazAxIGFpci1zY2FuLCB0aGVuIHNrMDIgZGVhbC1jaGVjayJdCiAgICAgICAgRzJbInNrMDEgYWlyLXNjYW4sIHNrMDIgZGVhbC1jaGVjaywgc2swMyBkaWdlc3QtZWRpdCJdCiAgICAgICAgRzNbIlNjYW5zIFggYW5kIHZlcmlmaWVzIG9uIHNhbGVzIHBhZ2VzIC0gb3IgcmVwb3J0cyBubyBxdWFsaWZ5aW5nIGNhbmRpZGF0ZXMiXQogICAgICAgIEc0WyJSZWNlcHRpb24gb25seTogc2hhcGVzIGNvbnN1bHRhdGlvbnMgaW50byBtZW1vcywgbmV2ZXIgaW52ZXN0aWdhdGVzIl0KICAgICAgICBHNVsiTm9vbiBzY2FuLCBuaWdodCBzY2FuLCBXZWRuZXNkYXkgZGlnZXN0IC0gaW5zdHJ1Y3Rpb25zIGFyZSBzZWxmLWNvbnRhaW5lZCJdCiAgICAgICAgRzZbIlNjb3JlcyBhbmQgYSBkaWdlc3QgY29tZSBvdXQsIHNvIHRoZSBsb29wIGlzIHByb3ZlbiJdCiAgICAgICAgRzAgLS0+IEcxIC0tPiBHMiAtLT4gRzMgLS0+IEc0IC0tPiBHNSAtLT4gRzYKICAgIGVuZAogICAgVTAgLS4tPiBHMAogICAgVTEgLS4tPiBHMQogICAgVTIgLS4tPiBHMgogICAgVTMgLS4tPiBHMwogICAgVTQgLS4tPiBHNAogICAgVTUgLS4tPiBHNQogICAgVTYgLS4tPiBHNgogICAgVTYgLS0+IERPTkVbIlNldHVwIGNvbXBsZXRlIl0KYGBgCgojIyMgV2hhdCBpcyBhbHJlYWR5IHByb3ZlbiAobWVhc3VyZWQsIG5vdCBjbGFpbWVkKQoKLSAqKlJ1bm5pbmcgaW4gcHJvZHVjdGlvbiBvbiB0aGUgZnJlZSBwbGFuLioqIFRocmVlIGF1dG9tYXRpb25zIOKAlCBhIG5vb24gc2NhbiwgYSBuaWdodCBzY2FuLCBhbmQgYSBXZWRuZXNkYXkgZGlnZXN0IChKU1QpIOKAlCBoYXZlIHJ1biBkYWlseSBzaW5jZSAyMDI2LTEyLTAzLiBPZiB0aGUgMTIgZGFpbHktc2NhbiBub3RpZmljYXRpb25zIGluc3BlY3RlZCBmb3IgMjAyNi0xMi0wNiB0byAxMi0xMywgMTAgaG9uZXN0bHkgcmVwb3J0ZWQgemVybyBjYW5kaWRhdGVzIGFuZCAyIGNhcnJpZWQgcmVhbCwgZnVsbHkgdmVyaWZpZWQgZGVhbHMuIFRoZSBzeXN0ZW0gZG9lcyBub3QgaW52ZW50IHNhbGVzIHRvIGZpbGwgdGhlIHBhZ2UuCi0gKipSZWFsIGRlYWxzLCB2ZXJpZmllZCBlbmQgdG8gZW5kLioqIFJlbW5hbnQgSUkgb24gU3RlYW0gYXQgOTAlIG9mZiAoc2NvcmUgNTQuNjIsIGRlYWRsaW5lIHJlYWQgY29ycmVjdGx5KSBhbmQgYW4gQW1hem9uIHNtYXJ0IGNsb2NrIGF0IDI1JSBvZmYgKHNjb3JlIDU5Ljg1LCBzYW1lLWRheSBkZWFkbGluZSkgYm90aCBwYXNzZWQgd2l0aCBudW1lcmljIGRpc2NvdW50IHJhdGVzIGNvbmZpcm1lZCBpbiBKUFkg4oCUIG5vIGd1ZXNzaW5nLgotICoqQSB0cmFuc3BhcmVudCBzY29yZS4qKiBFdmVyeSBkZWFsIGlzIHNjb3JlZCAw4oCTMTAwIGZyb20gcmVhY3Rpb24gdm9sdW1lL25hdHVyYWxuZXNzLCBkaXNjb3VudCBkZXB0aCwgdXJnZW5jeSBhbmQgYXV0aGVudGljaXR5LCB3aXRoIGhhcmQgZ2F0ZXMgKHVudHJ1c3RlZCBzZWxsZXIsIG91dCBvZiBzdG9jaywgcGFzc2VkIGRlYWRsaW5lLCBvciB0b28gbXVjaCBzcGFtIHNpZ25hbCA9IDApLiBUaGUgZm9ybXVsYSBpcyBpbiB0aGlzIHJlcG8gKGBzY29yZXIucHlgKSBhbmQgcmVwcm9kdWNlcyB0aGUgcmVjb3JkZWQgc2NvcmVzOiBhIHdvcmtlZCBleGFtcGxlIGF0IGV4YWN0bHkgNTYuNDksIGFuZCBhIGxpdmUgQWlyUG9kcyBQcm8gMyB0cmlhbCBhdCA2OS41NCAoOSByZXBsaWVzLCA5OCBxdW90ZXMsIG5hdHVyYWxuZXNzIDAuNzIsIG5vIHNwYW0gZmxhZ3MsIG9mZmljaWFsIHN0b3JlZnJvbnQgYW5kIGRlYWRsaW5lIGNvbmZpcm1lZCkuCi0gKipPbmx5IEdyb2sgY2FuIGJlIHRoZSBzZW5zb3IuKiogUmVhZGluZyB0aGUgbGl2ZSwgb3JnYW5pYyByZWFjdGlvbiBsYXllciBvZiBYIOKAlCByZXBsaWVzLCBxdW90ZXMsIGhvdyBuYXR1cmFsIHRoZSBjb252ZXJzYXRpb24gaXMg4oCUIGlzIHRoZSBvbmUgc3RhZ2Ugbm8gb3RoZXIgYWdlbnQgaW4gbXkgc3RhY2sgY291bGQgZG8uIFRoYXQgaXMgd2h5IERlYWxQcm9vZiBpcyBidWlsdCBvbiBHcm9rIGFuZCBvbmx5IEdyb2s6IHRocmVlIFNraWxscyAoYWlyLXNjYW4sIGRlYWwtY2hlY2ssIGRpZ2VzdC1lZGl0KSBpbnNpZGUgYSBQcm9qZWN0LCBBdXRvbWF0aW9ucyBmb3IgdGhlIGRhaWx5IHJoeXRobSwgYW5kIGEgcmVjZXB0aW9uIEJvdCBhcyB0aGUgcHVibGljIGZyb250IGRvb3IuCgoKIyMjIEJ1aWx0IGFyb3VuZCBHcm9rJ3MgbWVhc3VyZWQgbGltaXRzCgpJIG1hcHBlZCB0aGUgZnJlZSB0aWVyJ3Mgd2FsbHMgYnkgdGVzdGluZywgdGhlbiBkZXNpZ25lZCBhcm91bmQgZWFjaCBvbmU6IGF1dG9tYXRpb25zIGNhbm5vdCByZWFkIFByb2plY3QgZmlsZXMsIHNvIGV2ZXJ5IGF1dG9tYXRpb24gaW5zdHJ1Y3Rpb24gaXMgZnVsbHkgc2VsZi1jb250YWluZWQsIGdlbmVyYXRlZCBmcm9tIG9uZSBydWxlIGZpbGUgaW4gdGhlIFByb2plY3Q7IEJvdHMgY2Fubm90IHVzZSBTa2lsbHMgb3IgZmlsZXMsIHNvIGludmVzdGlnYXRpb24gbGl2ZXMgaW4gdGhlIFByb2plY3QgYW5kIHRoZSBCb3Qgb25seSByZWNlaXZlcyBhbmQgb3JnYW5pc2VzIGNvbnN1bHRhdGlvbnMg4oCUIGl0cyBkZXNjcmlwdGlvbiBmaWVsZCwgd2hpY2ggSSB2ZXJpZmllZCBhY3R1YWxseSBzdGVlcnMgaXRzIGJlaGF2aW91ciwgY2FycmllcyBpdHMgd2hvbGUgcm9sZTsgZmlsZSAiYXBwZW5kIiByZXF1ZXN0cyBvdmVyd3JpdGUsIHNvIHRoZSBydWxlIGlzIGZ1bGwtZmlsZSByZXdyaXRlOyBhIGZvdXJ0aCBkYWlseSBhdXRvbWF0aW9uIGhpdCB0aGUgZnJlZSB1c2FnZSBsaW1pdCwgc28gdGhlIGNhZGVuY2UgaXMgdHdvIHNjYW5zIHBsdXMgYSB3ZWVrbHkgZGlnZXN0IOKAlCBhbmQgb24gMjAyNi0xMi0xNyB0aGUgZnJlZSBwbGFuJ3MgdXNhZ2UgbGltaXQgc3RvcHBlZCBQcm9qZWN0IGNoYXRzIG91dHJpZ2h0IGR1cmluZyBzZXR1cCB3b3JrICh0aGUgcmVjZXB0aW9uIEJvdCBrZXB0IGNoYXR0aW5nKSwgd2hpY2ggaXMgaXRzZWxmIHRoZSBjbGVhcmVzdCBtZWFzdXJlIG9mIGEgc3lzdGVtIGFjdHVhbGx5IGJlaW5nIHVzZWQgdG8gdGhlIGVkZ2Ugb2YgdGhlIGZyZWUgdGllcjsgYW5kIEdyb2sncyBicm93c2VyIHByZXNlbnRzIGEgVVMgZGVsaXZlcnkgbG9jYXRpb24sIHNvIEpQWSBwcmljZXMgYXJlIHJlY292ZXJlZCBpbiB0aHJlZSBzdGVwcyAocHJpY2UtaGlzdG9yeSBzZXJ2aWNlcyBieSBBU0lOLCB0aGUgc2FtZSBwcm9kdWN0J3MgSmFwYW5lc2Ugc3RvcmVmcm9udHMsIHByaWNlcyBxdW90ZWQgaW4gSmFwYW5lc2UgbWVkaWEpIOKAlCBhbmQgaWYgYSBkaXNjb3VudCBzdGlsbCBjYW5ub3QgYmUgY29uZmlybWVkIG51bWVyaWNhbGx5LCBpdCBpcyByZWNvcmRlZCBhcyB1bmNvbmZpcm1lZCwgbmV2ZXIgZXN0aW1hdGVkLgoKIyMjIFRoZSBuZXh0IHN0ZXAgbmVlZHMgVWx0cmEKClRoZSB2ZXJpZmljYXRpb24gZW5naW5lIGlzIHByb3ZlbiBvbiB0aGUgZnJlZSBwbGFuLiBXaGF0IGl0IGNhbm5vdCBkbyB5ZXQgaXMgYmVjb21lIGFuIGFwcCBvdGhlciBwZW9wbGUgY2FuIG9wZW46IGJ1aWxkaW5nIGFuZCBwdWJsaXNoaW5nIHdpdGggR3JvayBCdWlsZCBzaXRzIGJlaGluZCB0aGUgcGFpZCB3YWxsIEkgaGl0IHdoaWxlIHRlc3RpbmcgQm90cy4gV2l0aCBVbHRyYSBJIHdvdWxkIHB1Ymxpc2ggRGVhbFByb29mIGFzIGEgR3JvayBCdWlsZCBhcHAg4oCUIHRoZSByZWNlcHRpb24gQm90IGFzIGl0cyBsaXZlIGZyb250IGRvb3IsIGNvbm5lY3Rvci1iYXNlZCBwcmljZSBoaXN0b3J5LCBsb2NhbGUgcGFja3Mgc28gdGhlIHNhbWUgdmVyaWZpY2F0aW9uIGFkYXB0cyB0byBlYWNoIGNvdW50cnkncyBzdG9yZXMgYW5kIGN1cnJlbmN5LCBwbHVzIGEgdGFzdGUgcHJvZmlsZSAoZGVzaWduZWQpIHRoYXQgdHVybnMgIkkgdmFndWVseSB3YW50IHNvbWV0aGluZyBjaGVhcCIgaW50byBhIHBlcnNvbmFsIGVmZmVjdGl2ZSBwcmljZS4gU2FtZSBydWxlIHRocm91Z2hvdXQ6IHByb29mLCBub3QgaHlwZS4KCipDb29yZGluYXRpb24gYW5kIHZlcmlmaWNhdGlvbiBvZiB0aGlzIGJ1aWxkIHdlcmUgYXNzaXN0ZWQgYnkgTXVzZTsgR3JvayBpcyB0aGUgc3lzdGVtJ3MgaXJyZXBsYWNlYWJsZSBzZW5zb3IuKgoKIyMjIFRoaXMgcmVwb3NpdG9yeQoKLSBgc2tpbGxzL2Ag4oCUIHRoZSB0aHJlZSBTa2lsbHMgZXhhY3RseSBhcyByZWdpc3RlcmVkIGluIHRoZSBHcm9rIGFwcCAoU0tJTEwubWQgZm9ybWF0KTogYHNrMDEtYWlyLXNjYW5gIChYIGFpciBzY2FuKSwgYHNrMDItZGVhbC1jaGVja2AgKHNhbGVzLXBhZ2UgdmVyaWZpY2F0aW9uIGFuZCBzY29yaW5nIGlucHV0cyksIGBzazAzLWRpZ2VzdC1lZGl0YCAod2Vla2x5IGRpZ2VzdCkKLSBgcHJvamVjdC1pbnN0cnVjdGlvbnMubWRgIOKAlCB0aGUgUHJvamVjdCdzIGFsd2F5cy1vbiBpbnN0cnVjdGlvbnMgKHJvdXRlcyBjb25zdWx0YXRpb24gbWVtb3MgYW5kIHNjYW4gcmVzdWx0cyB0aHJvdWdoIHNrMDEg4oaSIHNrMDIpCi0gYHNjb3Jlci5weWAg4oCUIHRoZSBwdWJsaXNoZWQgc2NvcmluZyBmb3JtdWxhLCBkZXRlcm1pbmlzdGljIGFuZCBkZXBlbmRlbmN5LWZyZWUuIFJ1bjogYHB5dGhvbjMgc2NvcmVyLnB5IGRhdGEvY2FuZGlkYXRlcy5qc29uIG91dC9zY29yZWQuanNvbmAKLSBgZGF0YS9jYW5kaWRhdGVzLmpzb25gIOKAlCByZWNvcmRlZCB0cmlhbCBjYW5kaWRhdGVzIChhIHdvcmtlZCBleGFtcGxlIGFuZCB0aGUgMjAyNi0xMi0wNiBsaXZlIHRyaWFsKQotIGBvdXQvc2NvcmVkLmpzb25gIOKAlCBzY29yZWQgcHJvZHVjdGlvbiBleGFtcGxlcyAoMjAyNi0xMi0wNyBhbmQgMjAyNi0xMi0xMiBuaWdodCBzY2FucykKClB1YmxpYyBzYWxlIGluZm9ybWF0aW9uIG9ubHkuIE5vIHBlcnNvbmFsIGRhdGEuCg==
+# DealProof — proof, not hype, for real sales
+
+**DealProof is a working sale-verification system that runs entirely inside the free PC Grok app.** It reads the live "air" on X — organic replies and quotes from real shoppers — throws out affiliate pushes, deal bots, resale bait and engagement farming, then verifies every surviving candidate against the actual sales page (official store, real discount rate, deadline, stock) before scoring it with a published formula. **When nothing passes, it says so.** An honest "no candidates" is the product's signature, not a failure.
+
+Built by a non-technical individual who designs systems with AI and verifies what the AI produces. Public sale information only; no personal data, ever.
+
+## How it runs
+
+Two entries — the twice-daily automations and a consultation at the reception bot — merge inside the Project, where the same two Skills always run in order: air-scan first, deal-check second. If nothing survives, the run ends with an honest "no qualifying candidates".
+
+```mermaid
+flowchart TB
+    A["Entry A - Automations: scan X twice a day, noon and night"]
+    B["Entry B - Ask the reception bot"]
+    BOT["Reception bot: hears the request and shapes a consultation memo - reception only, no investigation"]
+    MEMO["Consultation memo"]
+    PROJ["DealProof Project: paste the memo into a new chat"]
+    RULES["Project instructions: route the work, sk01 then sk02"]
+    MERGE["Both entries merge in the Project"]
+    S1["sk01 air-scan: collect candidates from live reactions on X, drop affiliate posts, templates and bots"]
+    D1{"Any candidates left?"}
+    NONE["No qualifying candidates - stated honestly, run ends"]
+    S2["sk02 deal-check: verify price, discount rate, deadline and stock on the real sales page"]
+    JPY["JPY price recovery in 3 steps: price-history service, Japanese storefronts, Japanese sale articles"]
+    D2{"Discount rate confirmed as a number?"}
+    NOSCORE["No score - a number is never guessed"]
+    GATE{"Gate: verified deal, in stock, in time, authenticity 0.50 or more"}
+    ZERO["Score 0"]
+    SCORE["Score: 0 to 100 by the published formula"]
+    NOTIFY["Notification: results arrive by email and in the app"]
+    S3["sk03 digest-edit: Wednesday digest, slides and Markdown"]
+    A --> MERGE
+    B --> BOT --> MEMO --> PROJ --> RULES --> MERGE
+    MERGE --> S1 --> D1
+    D1 -->|none| NONE
+    D1 -->|yes| S2
+    S2 --> JPY --> D2
+    D2 -->|no| NOSCORE
+    D2 -->|yes| GATE
+    GATE -->|fail| ZERO
+    GATE -->|pass| SCORE
+    SCORE --> NOTIFY
+    SCORE --> S3
+```
+
+## Setup
+
+Everything is set up inside the free PC Grok app: one Project, three Skills, one reception bot, three automations. The left lane is what the user does; the right lane is what Grok does with it.
+
+```mermaid
+flowchart TB
+    subgraph USER["You do"]
+        U0["Step 0 - Create one dedicated DealProof Project"]
+        U1["Step 1 - Paste the Project instructions and save"]
+        U2["Step 2 - Register the three Skills, full text pasted"]
+        U3["Step 3 - Send one test consultation in a new Project chat"]
+        U4["Step 4 - Create one reception bot, paste its description"]
+        U5["Step 5 - Create the three automations"]
+        U6["Step 6 - Run one full loop: bot, memo, scan, check, digest"]
+        U0 --> U1 --> U2 --> U3 --> U4 --> U5 --> U6
+    end
+    subgraph GROK["Grok does"]
+        G0["The Project becomes the workspace for all checks"]
+        G1["Routes every memo in order: sk01 air-scan, then sk02 deal-check"]
+        G2["sk01 air-scan, sk02 deal-check, sk03 digest-edit"]
+        G3["Scans X and verifies on sales pages - or reports no qualifying candidates"]
+        G4["Reception only: shapes consultations into memos, never investigates"]
+        G5["Noon scan, night scan, Wednesday digest - instructions are self-contained"]
+        G6["Scores and a digest come out, so the loop is proven"]
+        G0 --> G1 --> G2 --> G3 --> G4 --> G5 --> G6
+    end
+    U0 -.-> G0
+    U1 -.-> G1
+    U2 -.-> G2
+    U3 -.-> G3
+    U4 -.-> G4
+    U5 -.-> G5
+    U6 -.-> G6
+    U6 --> DONE["Setup complete"]
+```
+
+### What is already proven (measured, not claimed)
+
+- **Running in production on the free plan.** Three automations — a noon scan, a night scan, and a Wednesday digest (JST) — have run daily since 2026-12-03. Of the 12 daily-scan notifications inspected for 2026-12-06 to 12-13, 10 honestly reported zero candidates and 2 carried real, fully verified deals. The system does not invent sales to fill the page.
+- **Real deals, verified end to end.** Remnant II on Steam at 90% off (score 54.62, deadline read correctly) and an Amazon smart clock at 25% off (score 59.85, same-day deadline) both passed with numeric discount rates confirmed in JPY — no guessing.
+- **A transparent score.** Every deal is scored 0–100 from reaction volume/naturalness, discount depth, urgency and authenticity, with hard gates (untrusted seller, out of stock, passed deadline, or too much spam signal = 0). The formula is in this repo (`scorer.py`) and reproduces the recorded scores: a worked example at exactly 56.49, and a live AirPods Pro 3 trial at 69.54 (9 replies, 98 quotes, naturalness 0.72, no spam flags, official storefront and deadline confirmed).
+- **Only Grok can be the sensor.** Reading the live, organic reaction layer of X — replies, quotes, how natural the conversation is — is the one stage no other agent in my stack could do. That is why DealProof is built on Grok and only Grok: three Skills (air-scan, deal-check, digest-edit) inside a Project, Automations for the daily rhythm, and a reception Bot as the public front door.
+
+
+### Built around Grok's measured limits
+
+I mapped the free tier's walls by testing, then designed around each one: automations cannot read Project files, so every automation instruction is fully self-contained, generated from one rule file in the Project; Bots cannot use Skills or files, so investigation lives in the Project and the Bot only receives and organises consultations — its description field, which I verified actually steers its behaviour, carries its whole role; file "append" requests overwrite, so the rule is full-file rewrite; a fourth daily automation hit the free usage limit, so the cadence is two scans plus a weekly digest — and on 2026-12-17 the free plan's usage limit stopped Project chats outright during setup work (the reception Bot kept chatting), which is itself the clearest measure of a system actually being used to the edge of the free tier; and Grok's browser presents a US delivery location, so JPY prices are recovered in three steps (price-history services by ASIN, the same product's Japanese storefronts, prices quoted in Japanese media) — and if a discount still cannot be confirmed numerically, it is recorded as unconfirmed, never estimated.
+
+### The next step needs Ultra
+
+The verification engine is proven on the free plan. What it cannot do yet is become an app other people can open: building and publishing with Grok Build sits behind the paid wall I hit while testing Bots. With Ultra I would publish DealProof as a Grok Build app — the reception Bot as its live front door, connector-based price history, locale packs so the same verification adapts to each country's stores and currency, plus a taste profile (designed) that turns "I vaguely want something cheap" into a personal effective price. Same rule throughout: proof, not hype.
+
+*Coordination and verification of this build were assisted by Muse; Grok is the system's irreplaceable sensor.*
+
+### This repository
+
+- `skills/` — the three Skills exactly as registered in the Grok app (SKILL.md format): `sk01-air-scan` (X air scan), `sk02-deal-check` (sales-page verification and scoring inputs), `sk03-digest-edit` (weekly digest)
+- `project-instructions.md` — the Project's always-on instructions (routes consultation memos and scan results through sk01 → sk02)
+- `scorer.py` — the published scoring formula, deterministic and dependency-free. Run: `python3 scorer.py data/candidates.json out/scored.json`
+- `data/candidates.json` — recorded trial candidates (a worked example and the 2026-12-06 live trial)
+- `out/scored.json` — scored production examples (2026-12-07 and 2026-12-12 night scans)
+
+Public sale information only. No personal data.
