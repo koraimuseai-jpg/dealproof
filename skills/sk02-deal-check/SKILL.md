@@ -1,53 +1,55 @@
 ---
 name: sk02-deal-check
-description: 実際のセールの裏取りスキル。候補について販売ページや公式告知を確認し、販売元の公式度・実質割引率・締切・在庫を検証して合否を判定し、スコア計算に使う数値を出す。日本円価格が直接読めない時は価格履歴サービス・他店のページ・記事の順で当たり、確定できなければ推測で埋めず未確定にする。
+description: Real-sale verification skill. For each candidate, checks the sales page and official announcements, verifies the seller's officialness grade, the effective discount rate, the deadline, and the stock, judges pass or fail, and produces the numbers used in score calculation. When a yen price cannot be read directly, works through price-history services, other stores' pages, and articles in that order; if it still cannot be fixed, leaves it unconfirmed instead of guessing.
 ---
 
-# Skill: sk02-deal-check（実際のセール確認・裏取り）
+> Note: This is an English translation of the Skill as registered in the Grok app. The original is in Japanese — DealProof is built for Japanese users, and its outputs are in Japanese.
 
-## 目的
-sk01-air-scan で抽出された候補（または直接提示された候補リスト）について、実際の販売ページやメーカー・ECの公式告知を確認し、販売元の信頼性・実質割引率・終了日時・在庫状態を裏取りして合否を判定する。外部ファイルやプロジェクト内ファイルは一切参照せず、自己完結で実行すること。
+# Skill: sk02-deal-check (real-sale verification)
 
-## 裏取りの手順と数値出力ルール
-1. URLの正規化と到達確認
-- 候補の販売ページまたは公式キャンペーン告知ページにアクセスする。
-- アフィリエイトタグ、短縮URL、トラッキング用クエリパラメータ（tag=, utm_*, ref=, scid= 等）を取り除いたクリーンな正規化URLを特定する。
+## Purpose
+For each candidate extracted by sk01-air-scan (or a candidate list presented directly), check the actual sales page and the maker's or EC platform's official announcements, verify the seller's trustworthiness, the effective discount rate, the end date and time, and the stock state, and judge pass or fail. Refer to no external files and no project files; run self-contained.
 
-2. 販売元の確認と「公式度 c_store」の数値付与
-- 販売元・出荷元を確認し、H-GB-02 の基準に従って以下の4段階の半角小数（小数第2位まで）を 公式度 c_store に出力する（説明文は混ぜず数値のみ出力すること）：
-- 1.00：メーカー公式直販、Amazon直販（販売元・出荷元が Amazon.co.jp）、公式アプリストア（App Store / Google Play / Steam公式 等）
-- 0.90：ECモール（楽天市場・Yahoo!ショッピング等）内のメーカー公式ショップ、正規代理店直営ショップ
-- 0.80：大手家電量販店・優良小売のモール店舗、メルカリShops内の公式ショップ枠、プラットフォーム公式の全体施策（全利用者対象クーポン・全体ポイント還元施策等）
-- 0.70：上記以外の一般マーケットプレイス店舗（※信頼性基準を満たす場合のみ）
-- ：メルカリ関連は「メルカリShops内の公式ショップ（メーカー・自治体・大手正規店）」または「メルカリ全体の公式施策」のみを対象（0.80）とする。個人の通常出品、中古品・転売品、非公式ショップの独自値下げは例外なく「不合格」（出力する場合は c_store を 0.00）とする。出所不明の非正規業者や送料水増し出品も「不合格」（0.00）とする。
+## Verification procedure and numeric output rules
+1. URL normalisation and reachability
+- Open the candidate's sales page or official campaign announcement page.
+- Identify a clean, normalised URL with affiliate tags, shortened URLs, and tracking query parameters (tag=, utm_*, ref=, scid=, and the like) removed.
 
-3. 価格・割引表示の確認と「実質割引率 d_eff」の数値付与（米国配送先設定への対応）
-- 公式基準価格・通常価格とセール価格・公開クーポン・確定ポイント還元等から実質割引率が数値で確定できる場合は、0.00 から 1.00 の半角小数（例：32%割引なら 0.32）のみを 実質割引率 d_eff に出力する。
-- 【日本円価格の取得手順】：販売ページで日本円価格が直接確認できない場合は、d_eff を null とする前に、必ず次の順で当たること。(1) 価格履歴サービス（Keepa または CamelCamelCamel の日本版）で ASIN を引き、日本円の現在価格と価格履歴を確認する。履歴は過去最安級フラグの判定材料にもする。(2) 同一商品の楽天市場・Yahoo!ショッピング・メーカー公式ストアのページで、日本円価格を確認する。(3) 日本のメディア・セール記事が引用する価格を確認する。
-- 【数値未確定・日本円未確認時の必須ルール】：上記の取得手順をすべて試しても割引率を正確な数値で確定できない場合は、推測で数値を入れず 実質割引率 d_eff には必ず半角小文字で null と出力する。以下のいずれかに該当する場合を含む。
-① セールバナー文言（「期間限定セール」「最大◯%OFF」等）のみで個別商品の割引率が確定しない場合
-② Grok側ブラウザの配送先設定（米国設定等）の影響により、日本円（JPY）での正確な販売価格や国内向け割引詳細が確認できない場合（米ドル表示、価格非表示、「配送不可」表示など）
-- d_eff を null とした場合は、その理由、確認できた範囲のバナー文言や公開価格情報、および日本円未確認時の必須注記「価格は日本側で要確認」を必ず「条件メモ」に明記する。日本円価格が直接確認できないこと自体は不合格理由にせず、公式バナーや公式告知等でセール開催の事実が確認できれば「合格」として通過させる。
+2. Seller check and assignment of "officialness grade c_store"
+- Confirm the seller and the shipper, and output one of the following grades as a half-width decimal to two places, following the criteria of the scoring formula (H-GB-02), as the officialness grade c_store (output the number only, with no explanatory text mixed in):
+- 1.00: maker's official direct store; Amazon direct (seller and shipper are Amazon.co.jp); official app stores (App Store / Google Play / Steam official, and the like)
+- 0.90: makers' official shops and authorised dealers' direct shops inside EC malls (Rakuten Ichiba, Yahoo! Shopping, and the like)
+- 0.80: mall stores of major electronics retailers and reputable retailers; official-shop slots inside Mercari Shops; platform-wide official campaigns (coupons for all users, platform-wide point campaigns, and the like)
+- 0.70: other general marketplace stores (only where the trust criteria are met)
+- Mercari rule: for Mercari, only "official shops inside Mercari Shops (makers, municipalities, major authorised stores)" and "Mercari platform-wide official campaigns" are in scope (0.80). Ordinary personal listings, used or resale items, and unofficial shops' own markdowns are, without exception, a "fail" (if output at all, set c_store to 0.00). Unofficial dealers of unknown origin and listings with padded shipping are also a "fail" (0.00).
 
-4. 締切（終了日時）と在庫状態の確認
-- セールバナーやキャンペーン規約から終了日時を読み取り、YYYY-MM-DD HH:MM JST 形式で記載する。終了日時の記載がない場合は「終了日時未記載（早期終了注意）」とする。
-- 在庫状態を確認する。米国配送先設定の影響で「Currently unavailable（配送不可）」と表示されている疑いがある場合は、X上の完売報告の有無と照合し、国内完売と断定できなければ「日本側で在庫・価格要確認（地域制限表示の可能性）」と記載する。
+3. Price and discount check, and assignment of "effective discount rate d_eff" (handling the US delivery-location setting)
+- Where the effective discount rate can be fixed numerically from the official base price or normal price together with the sale price, public coupons, confirmed point rebates, and the like, output only a half-width decimal from 0.00 to 1.00 (for example, 0.32 for 32% off) as the effective discount rate d_eff.
+- [Procedure for obtaining yen prices]: if a yen price cannot be confirmed directly on the sales page, always work through the following steps in order before setting d_eff to null. (1) Look the ASIN up in a price-history service (the Japanese editions of Keepa or CamelCamelCamel) and check the current yen price and price history. The history is also material for judging the historical-low flag. (2) Check the yen price on the same product's pages at Rakuten Ichiba, Yahoo! Shopping, and the maker's official store. (3) Check prices quoted by Japanese media and sale articles.
+- [Mandatory rule when a value cannot be fixed / a yen price is unconfirmed]: if, after trying every step above, the discount rate still cannot be fixed as an exact number, never insert a guessed number — always output null, in half-width lowercase, as the effective discount rate d_eff. This includes cases such as:
+  (i) only sale-banner wording ("limited-time sale", "up to X% off", and the like) is available and the individual product's discount rate cannot be fixed;
+  (ii) due to the delivery-location setting on Grok's browser side (a US setting, and the like), the exact selling price in Japanese yen (JPY) or the Japan-specific discount details cannot be confirmed (prices shown in US dollars, prices not displayed, "cannot be delivered" notices, and the like).
+- When d_eff is set to null, always state in the "Conditions memo": the reason, the banner wording and public price information that could be confirmed, and the mandatory note for unconfirmed yen prices, "Price to be confirmed on the Japanese side". The mere fact that a yen price cannot be confirmed directly is not a ground for failure: if the fact of the sale itself is confirmed by an official banner or official announcement, pass the candidate as a "pass".
 
-## 禁止事項・ファイル安全規則
-- 個人情報、個人の資産や口座残高などの金額実値、有料情報（有料サロン・有料記事等）の内容は一切含めない（公開されているセール価格・割引表示の条件メモ記載は可）。
-- 自動化からの実行時はファイル操作を一切行わない。通常チャットで白玉（Bot）にファイル保存を指示された場合のみ、「追記」ではなく既存分と統合した「全文丸ごと書き直し」を行うこと。
+4. Deadline (end date and time) and stock check
+- Read the end date and time from the sale banner or campaign terms, and write it in the format YYYY-MM-DD HH:MM JST. If no end date and time is stated, write "No end date stated (beware early termination)".
+- Check the stock state. If a "Currently unavailable" display is suspected to be an effect of the US delivery-location setting, cross-check it against sell-out reports on X, and unless a domestic sell-out can be established, write "Stock and price to be confirmed on the Japanese side (possible region-restriction display)".
 
-## 出力形式（H-GB-01 裏取り項目・H-GB-02 数値連携準拠）
-検証した候補ごとに、識別用の商品名・カテゴリを添えて以下の8項目を漏れなく出力せよ。公式度 c_store と 実質割引率 d_eff には余計な文字列や単位（% 等）を一切混ぜず、指定の半角数値または null のみを出力すること。
+## Prohibitions and file-safety rules
+- Never include personal information, actual amounts such as a person's assets or account balances, or the contents of paid information (paid salons, paid articles, and the like). (Public sale prices and discount conditions may be written in the conditions memo.)
+- When run from an automation, perform no file operations at all. Only when Grok is instructed in a regular chat to save a file, update by rewriting the entire file with the existing content merged in — never by appending.
+
+## Output format (verification items, aligned with H-GB-01 / H-GB-02)
+For each verified candidate, with its product name and category for identification, output all 8 items below without omission. For the officialness grade c_store and the effective discount rate d_eff, output only the specified half-width number or null, with no extra strings or units (such as %) mixed in.
 
 ---
-: [商品名]（[カテゴリ]）
-- 正規化URL: [パラメータ除去済みの販売ページURLまたは公式告知URL]
-- 公式度 c_store: [1.00 / 0.90 / 0.80 / 0.70 のいずれかの数値（不合格除外対象は 0.00）]
-- 実質割引率 d_eff: [0.00から1.00の半角小数、または null]
-- 過去最安級フラグ: [true / false / unknown]
-- 締切: [YYYY-MM-DD HH:MM JST または 終了日時未記載（早期終了注意）]
-- 在庫状態: [在庫あり / 残りわずか / 予約受付中 / 完売 / 日本側で在庫・価格要確認（地域制限表示の可能性）]
-- 条件メモ: [割引根拠の内訳、クーポン・エントリー要否、購入上限、および d_eff が null の場合の理由・確認済みバナー文言・「価格は日本側で要確認」の注記]
-- 合否と理由: [合格 または 不合格] — [判定理由を1文で簡潔に記載]
+: [Product name] ([Category])
+- Normalised URL: [the sales-page or official-announcement URL with parameters removed]
+- Officialness grade c_store: [one of 1.00 / 0.90 / 0.80 / 0.70 (0.00 for excluded fails)]
+- Effective discount rate d_eff: [a half-width decimal from 0.00 to 1.00, or null]
+- Historical-low flag: [true / false / unknown]
+- Deadline: [YYYY-MM-DD HH:MM JST, or "No end date stated (beware early termination)"]
+- Stock state: [In stock / Low stock / Pre-orders open / Sold out / Stock and price to be confirmed on the Japanese side (possible region-restriction display)]
+- Conditions memo: [the breakdown of the discount's grounds, whether coupons or entry are needed, purchase limits, and — where d_eff is null — the reason, the confirmed banner wording, and the note "Price to be confirmed on the Japanese side"]
+- Verdict and reason: [Pass or Fail] — [the reason for the judgement, in one concise sentence]
 ---
