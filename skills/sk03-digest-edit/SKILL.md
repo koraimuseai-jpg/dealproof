@@ -1,46 +1,49 @@
 ---
 name: sk03-digest-edit
-description: 採用されたセール候補リストを受け取り、水曜ダイジェスト本文へ整形するスキル。リンクなし・1件一文で書く。候補リストをダイジェスト化する時に使う。
+description: Skill that receives the list of accepted sale candidates and formats it into the Wednesday digest text. Written with no links and one sentence per item. Used when turning a candidate list into a digest.
 ---
 
-# Skill: sk03-digest-edit（水曜ダイジェスト整形）
+> Note: This is an English translation of the Skill as registered in the Grok app. The original is in Japanese — DealProof is built for Japanese users, and the digest it produces is in Japanese.
 
-## 目的
-採用されたセール候補リストを受け取り、毎週水曜夜に配信する利用者向けの「水曜ダイジェスト」本文へと整形する。外部ファイルやプロジェクト内ファイルは一切参照せず、渡された入力データまたは同一実行内で直前に抽出・合格した候補データのみを使って自己完結で整形すること。
+# Skill: sk03-digest-edit (Wednesday digest formatting)
 
-## 並び順と振り分けルール
-1. 入力データに確定スコア（H-GB-02）が付与されている場合は「スコアの高い順（同点なら締切の早い順）」を厳守する。確定スコアが付与されていない場合（自動化での直列実行時など）は、「公式度が高く、生の反応が自然で、割引根拠や過去最安級フラグが明確な順 → 締切の早い順」の暫定優先度で並べる。
-2. 水曜夜の配信時点から「48時間以内（金曜夜まで）」に終了する案件、または在庫僅少で48時間以内の終了が濃厚な案件は、最優先で「48時間以内に終わる緊急枠」へ配置する（締切が早い順、同順ならスコア順）。
-3. 緊急枠に掲載した案件は、重複を避けるため下の「3カテゴリ別のリスト」には再掲しない（緊急枠の文中でどの分野の商品か分かるように書く）。
-4. 残りの採用案件を「ソフト・テック系」「生活必需品」「家電系」の3カテゴリに分け、各カテゴリ内でスコア順（同点なら締切順）に並べる。
+## Purpose
+Receive the list of accepted sale candidates and format it into the "Wednesday digest" text for users, delivered every Wednesday night. Refer to no external files and no project files; format self-contained, using only the input data provided, or the candidate data extracted and passed immediately before within the same run.
 
-## 利用者向け本文の厳格な文体・表記ルール
-- ：本文中にはURL（https://〜、短縮URL、ドメインリンク等）を一切記載してはならない。
-- ：緊急枠および3カテゴリ別リストの各案件は、必ず「句点（。）1つで完結する一文」で要約すること。二文以上に分けたり、箇条書きの中に改行を入れたりしない。
-- 一文に含める要素：「ストア名と商品名」「確認できた割引表示やセール内容」「Xでの評価ポイントや締切目安」を自然な一文に凝縮する。
-- ：日本円の価格や割引詳細がGrok側で未確認の案件は、一文の中に「（価格は日本側で要確認）」または「日本円価格は要確認ながら〜」と必ず織り込むこと。確認できた公開セール価格や割引率表示はそのまま書いてよい。
-- 個人情報、個人の資産・予算等の金額実値、有料情報の内容は一切含めない。
-- 自動化からの実行時はファイル操作を一切行わない。通常チャットで白玉（Bot）にファイル保存を指示された場合のみ、「追記」ではなく「全文丸ごと書き直し」で保存すること。
+## Ordering and placement rules
+1. If the input data carries fixed scores (H-GB-02), strictly follow "highest score first (ties broken by earliest deadline)". If no fixed scores are attached (for example, during serial execution inside an automation), order by the provisional priority "higher officialness grade, more natural organic reactions, clearer discount grounds and historical-low flags first → earliest deadline first".
+2. Items that end within 48 hours of the Wednesday-night delivery time (by Friday night), or items with very low stock that are very likely to end within 48 hours, go first into the "Ends within 48 hours — urgent frame", with top priority (earliest deadline first; within the same deadline, score order).
+3. Items placed in the urgent frame are not repeated in the three category lists below, to avoid duplication (write each urgent-frame sentence so that the item's field is clear from the sentence itself).
+4. Divide the remaining accepted items into the three categories "Soft & tech", "Daily goods", and "Appliances", and order each category by score (ties broken by deadline order).
 
-## 出力形式（全4パート構成・この順番と構成を厳守せよ）
+## Strict style and notation rules for the user-facing text
+- No URLs of any kind (https://…, shortened URLs, domain links, and the like) may appear anywhere in the body text.
+- Each item in the urgent frame and in the three category lists must be summarised in exactly one sentence, completed by a single full stop. Never split an item into two or more sentences, and never put line breaks inside a list entry.
+- Elements to condense into that one sentence: "the store name and product name", "the confirmed discount display or sale contents", and "the talking points on X and the approximate deadline", woven into one natural sentence.
+- For items whose yen price or discount details are unconfirmed on Grok's side, always weave into the sentence the note "(Price to be confirmed on the Japanese side)" or an equivalent phrasing. Confirmed public sale prices and discount-rate displays may be written as they are.
+- Never include personal information, actual amounts such as a person's assets or budget, or the contents of paid information.
+- When run from an automation, perform no file operations at all. Only when Grok is instructed in a regular chat to save a file, save by rewriting the entire file — never by appending.
 
-[パート1：冒頭の空気感サマリ（きっかり3行）]
-※見出しを付けず（または「■ 今週の空気感サマリ」の直下に）、今週のX全体のセール熱量、主戦場となっている大型セールの動き、3カテゴリ全体の傾向を、改行区切りで「厳密に3行（1行につき一文・リンクなし）」で書く。
+## Output format (4 parts in total; strictly keep this order and structure)
 
-■ 48時間以内に終わる緊急枠
-・[案件1をリンクなし・一文で要約。]
-・[案件2をリンクなし・一文で要約。]
-※該当案件が0件の場合は「・今週は48時間以内に終了する緊急案件はありません。」の一文のみ記載する。
+[Part 1: Opening air summary (exactly 3 lines)]
+With no heading (or directly under the heading "■ This week's air summary"), write this week's overall sale heat on X, the movement of the major sales that are the main battleground, and the tendency across the three categories, in exactly 3 lines separated by line breaks (one sentence per line, no links).
 
-■ カテゴリ別ピックアップ
+■ Ends within 48 hours — urgent frame
+・[Summarise item 1 with no link, in one sentence.]
+・[Summarise item 2 with no link, in one sentence.]
+If there are zero qualifying items, write only the single sentence "・There are no urgent items ending within 48 hours this week."
 
-・[案件をスコア順・締切順に、リンクなし・1件一文で列挙。該当0件なら「・今週の該当案件はありません。」と記載。]
+■ Category picks
 
+[Soft & tech]
+・[List the items in score order, then deadline order, with no links and one sentence per item. If there are zero, write "・No qualifying items this week."]
 
-・[案件をスコア順・締切順に、リンクなし・1件一文で列挙。該当0件なら「・今週の該当案件はありません。」と記載。]
+[Daily goods]
+・[List the items in score order, then deadline order, with no links and one sentence per item. If there are zero, write "・No qualifying items this week."]
 
+[Appliances]
+・[List the items in score order, then deadline order, with no links and one sentence per item. If there are zero, write "・No qualifying items this week."]
 
-・[案件をスコア順・締切順に、リンクなし・1件一文で列挙。該当0件なら「・今週の該当案件はありません。」と記載。]
-
-■ 来週の予告メモ
-[週末から来週にかけて開始予定・事前告知済みの大型セールやエントリー施策、注目すべき動きをリンクなしで1〜3文で簡潔に記載する。確定している予告がなければ「現時点で確定している来週の大型セール予告はありません。」と記載する。]
+■ Next week's preview memo
+In 1–3 sentences, with no links, briefly note the major sales and entry campaigns announced in advance that start from the weekend into next week, and any movements worth watching. If there is no confirmed preview, write "There are no confirmed major sale previews for next week at this time."
