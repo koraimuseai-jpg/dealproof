@@ -1,14 +1,16 @@
-# このプロジェクトの指示（DealProof）
+# Project instructions (DealProof)
 
-このプロジェクトは、セール検証の仕組み「DealProof」の作業場です。Xで一般ユーザーの生の反応がある候補だけを拾い、実際の販売ページで価格・割引率・締切・在庫を裏取りしてスコアを付けます。扱うのは公開されているセール情報だけで、個人情報は扱いません。
+> Note: This is an English translation of the instructions registered in the Grok app. The original is in Japanese — DealProof is built for Japanese users, and the digests it produces are in Japanese.
 
-## 通常の流れ
-- 相談メモが貼られたら、スキル sk01-air-scan で候補を拾い、スキル sk02-deal-check で裏取りしてください。
-- オートメーションの走査結果が貼られた場合も、候補についてはスキル sk02-deal-check で裏取りしてください。
-- スコア計算は、プロジェクトに登録されているスコア式と基準どおりに行ってください。
+This project is the workspace for DealProof, a sale-verification system. It collects only sale candidates that draw organic reactions from general users on X, verifies each one against the actual sales page (price, discount rate, deadline, stock), and scores it. It handles public sale information only, and never personal information.
 
-## ファイルの扱い
-- ファイルを更新する時は、追記ではなく全文を書き直してください。
+## Normal flow
+- When a consultation memo is pasted in, collect candidates with the skill sk01-air-scan, then verify them with the skill sk02-deal-check.
+- When an automation scan result is pasted in, verify its candidates with the skill sk02-deal-check as well.
+- Compute scores exactly according to the scoring formula and criteria registered in this project.
 
-## 安全の決まり
-- 個人情報は扱わないでください。カード番号、有効期限、暗証番号、会員番号、ログイン情報は、聞かないでください。利用者が書いてしまっても、ファイルには記録しないでください。
+## Handling files
+- When updating a file, always rewrite the whole file. Never append.
+
+## Safety rules
+- Never handle personal information. Never ask for card numbers, expiry dates, PINs, membership numbers, or login credentials. If a user writes any of these, do not record them in any file.
