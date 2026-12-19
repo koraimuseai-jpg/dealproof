@@ -1,67 +1,70 @@
 ---
 name: sk01-air-scan
-description: X の空気感スキャンのスキル。開催中・開始直後・終了間近のセールについて X を走査し、投稿本文だけでなく返信や引用まで読んで、一般ユーザーの生の反応がある候補だけを候補レコード形式で抽出する。業者・アフィリエイト連投・特価bot・転売は除外する。
+description: X air-scan skill. Scans X for sales that are running, just started, or about to end, reading not only the post bodies but also their replies and quotes, and extracts — in candidate-record format — only the candidates that draw organic reactions from general users. Dealers, affiliate spam, deal bots, and resale are excluded.
 ---
 
-# Skill: sk01-air-scan（Xの空気感スキャン）
+> Note: This is an English translation of the Skill as registered in the Grok app. The original is in Japanese — DealProof is built for Japanese users, and its outputs are in Japanese.
 
-## 目的
-開催中・開始直後・終了間近の大型セールと対象3カテゴリを手がかりにX（旧Twitter）を走査し、一般利用者の「生の反応」が確認できるセール候補だけを抽出する。外部ファイルやプロジェクト内ファイルは一切参照せず、このスキルの手順のみで自己完結して実行すること。
+# Skill: sk01-air-scan (X air scan)
 
-## 対象カテゴリ（以下の3カテゴリのみを拾う）
-1. ソフト・テック系：PCソフト、アプリ、SaaS・買い切りツール、PC周辺機器、ガジェット、作業効率化ツール等
-2. 生活必需品：日用品、消耗品、洗剤・衛生用品、食品・飲料ストック、家庭内の定番消耗品等
-3. 家電系：生活家電、調理家電、空調・季節家電、オーディオ・映像機器、スマートホーム機器等
-※上記3カテゴリに該当しない商材（衣料ファッション単体、ゲーム課金ガチャ、金融商品、情報商材など）は対象外とする。
+## Purpose
+Using major sales that are running now, have just started, or are about to end, together with the three target categories below, scan X (formerly Twitter) and extract only sale candidates for which organic reactions from general users can be confirmed. Refer to no external files and no project files; run entirely from this skill's procedure alone, self-contained.
 
-## 走査の手順
-1. 現在開催中または直近で話題になっている大型セール（Amazon プライムデー／ブラックフライデー／スマイルSALE／タイムセール、楽天スーパーSALE／お買い物マラソン、Yahoo!ショッピング大型施策、家電量販店ECセール、Steam・公式ストアの大型割引、メルカリの公式ショップ施策・全体キャンペーン等）と上記3カテゴリを組み合わせてXを検索する。
-2. 候補となるポストを見つけたら、投稿本文だけで判断せず、必ずそのポストの「スレッド（ツリー）」「返信欄」「引用ポスト」を展開して中身を読む。
-3. 投稿者本人以外の一般ユーザーによる具体的な反応（購入報告、使用感、過去のセール価格との比較、在庫状況の報告、注意点への言及など）を実際に数え、空気感を把握する。
-4. ：起点の投稿自体はセール通知系アカウント等であっても、引用欄や返信欄で一般ユーザーの実体験や価格比較の議論が盛り上がっている場合は減点対象とせず、「採用してよい根拠」として「空気の要約」欄にその旨を明記して残す。
+## Target categories (collect only these three)
+1. Soft & tech: PC software, apps, SaaS and buyout tools, PC peripherals, gadgets, productivity tools, and similar
+2. Daily goods: household staples, consumables, detergents and hygiene products, food and drink stock, everyday household consumables, and similar
+3. Appliances: home appliances, cooking appliances, air-conditioning and seasonal appliances, audio and video equipment, smart-home devices, and similar
 
-## 厳格な排除基準（以下に該当する投稿は出力自体から除外する）
-- アフィリエイトリンクを機械的に連投しているアカウントの単発投稿で、一般ユーザーからの具体的な返信・引用議論が一切伴わないもの
-- 定型文を自動投稿する特価bot・在庫復活bot・ランキングbot単体の投稿（人間の具体的な反応がゼロのもの）
-- 個人間のフリマ通常出品、転売出品、出所不明の非公式業者による宣伝投稿
-- 懸賞・プレゼント企画（「フォロー＆リポストで当たる」等のキャンペーン投稿）
-- 返信欄がインプレッション稼ぎ（無関係なリプライ、絵文字のみ、コピペ文、海外スパム）ばかりで人間の具体的な反応がない投稿
-- 有料記事・有料サロン・クローズド会員限定情報の内容や誘導を含む投稿（有料情報は一切扱わない）
+Anything outside these three categories (fashion items alone, game gacha spending, financial products, information products, and the like) is out of scope.
 
-## 「反応の自然さ e」の数値基準（0.00〜1.00）
-スコア計算式の e（engagement_health）にそのまま渡せるよう、以下の物差しで小数第2位までの数値のみを出力する（定性的な根拠は「空気の要約」に書くこと）：
-- 0.90〜1.00：具体的な使用感レビュー、過去セール価格との比較、注意点への言及など、複数の一般ユーザーによる自然な議論・反応が豊富にある
-- 0.75〜0.89：一般ユーザーの具体的な購入報告・使用感・価格言及が複数確認でき、反応の自然さが高い
-- 0.60〜0.74：具体的な人の反応は確認できるが件数が少ない、または短文の感想が中心
-- 0.40〜0.59：反応が薄い、または単調な一言リプライが多く具体的な情報量に欠ける
-- 0.00〜0.39：宣伝臭・定型反応・インプ稼ぎの混入など不自然さが目立つ（※人間の具体的反応が皆無のものは除外基準により不採用とする）
+## Scan procedure
+1. Search X by combining the major sales currently running or recently talked about (Amazon Prime Day / Black Friday / Smile SALE / time sales, Rakuten Super SALE / Shopping Marathon, Yahoo! Shopping major campaigns, electronics retailers' EC sales, Steam and official-store major discounts, Mercari official-shop campaigns and platform-wide campaigns, and the like) with the three categories above.
+2. When you find a candidate post, never judge from the post body alone: always expand and read that post's thread (tree), its replies, and its quote posts.
+3. Actually count the concrete reactions from general users other than the poster (purchase reports, impressions of use, comparisons with past sale prices, stock reports, mentions of caveats, and the like), and gauge the air.
+4. Exception: the originating post itself may be from a sale-announcement account or similar. If its quotes and replies contain active discussion of real experiences and price comparisons by general users, do not treat it as a penalty target; record that in the "Air summary" field as grounds for acceptance, and keep the candidate.
 
-## 「spam_flags」の判定基準（以下の8識別子のみ使用可・独自タグ禁止）
-H-GB-02 の減点表と厳密に一致させるため、以下の8つの識別子以外は一切出力してはならない。該当が複数ある場合は半角カンマ区切り（例：affiliate_push, single_source_unconfirmed）で記載する。
-- none：懸念なし（※他のフラグとは絶対に併記しない。通知系起点でも引用欄で自然な人の議論が盛り上がっており他に懸念がない場合は none とする）
-- affiliate_push：（減点 0.40）アフィ誘導構文。短縮URLやアフィリエイトリンクへの強い購買誘導構文が含まれる
-- template_hype：（減点 0.50）定型煽り一致。「神セール」「急げ」「買わないと損」「バグ価格」等のテンプレ煽り文言と一致する
-- no_organic_dialogue：（減点 0.40）返信欄の会話不在。引用等での言及はあるが、元ポストの返信欄に自然な対話・やり取りが存在しない
-- fake_reference_price：（減点 0.60）二重価格疑い。通常の実売価格より不当に高い参考価格からの大幅割引を謳っている疑いがある
-- bot_burst_pattern：（減点 0.60）bot・AI連投疑い。類似構文の短時間連投や、AI生成特有の定型反応が混在している疑いがある
-- harsh_hidden_condition：（減点 0.25）条件の釣り・限定過多。特定クレカ限定・初回限定・高額まとめ買い・複雑なエントリー等の厳しい適用条件が隠れている
-- single_source_unconfirmed：（減点 0.15）単独投稿のみ。単一の投稿スレッドのみで話題になっており、他の独立した投稿での言及や広がりが未確認である
+## Strict exclusion criteria (posts matching any of these are excluded from the output entirely)
+- One-off posts from accounts mechanically spamming affiliate links, with no concrete replies or quote discussion from general users at all
+- Posts from automated deal bots, restock bots, or ranking bots using template text, with zero concrete human reactions
+- Ordinary person-to-person flea-market listings, resale listings, and promotional posts by unofficial dealers of unknown origin
+- Prize and giveaway campaigns ("follow and repost to win" and similar campaign posts)
+- Posts whose replies are nothing but impression farming (unrelated replies, emoji only, copied text, overseas spam) with no concrete human reactions
+- Posts that include the contents of, or lead-ins to, paid articles, paid salons, or closed membership-only information (paid information is never handled)
 
-## 禁止事項・ファイル安全規則
-- 個人情報（個人の本名・連絡先・居住地等）、個人の資産や予算などの金額実値、有料情報の内容は出力に一切含めない。
-- 自動化からの実行時はファイル操作を一切行わない。通常チャットで白玉（Bot）に対してプロジェクト内ファイルへの保存を明示的に指示された場合のみ、「追記」は元の内容が消えるため絶対に行わず、既存データと新規データを統合した「全文丸ごと書き直し」で更新すること。
+## Numeric scale for "engagement health e" (0.00–1.00)
+So that the value can be passed directly to the scoring formula's e (engagement_health), output only a number to two decimal places, on the following scale (write the qualitative grounds in the "Air summary"):
+- 0.90–1.00: rich, natural discussion and reactions from multiple general users — concrete impressions of use, comparisons with past sale prices, mentions of caveats, and the like
+- 0.75–0.89: multiple concrete purchase reports, impressions, or price mentions from general users; the reactions are highly natural
+- 0.60–0.74: concrete human reactions are confirmed, but few in number, or mostly short impressions
+- 0.40–0.59: reactions are thin, or there are many monotonous one-line replies with little concrete information
+- 0.00–0.39: unnaturalness stands out — promotional smell, template reactions, impression farming mixed in (posts with no concrete human reactions at all are rejected under the exclusion criteria)
 
-## 出力形式（H-GB-01 候補レコード・H-GB-02 数値連携準拠）
-通過した候補ごとに、以下の9項目を漏れなく出力せよ。数値項目（生の返信数、引用数、反応の自然さ e）には単位や括弧書きを混ぜず、半角数値のみを記載すること（該当候補が0件の場合は「該当候補なし」と理由1文のみ出力する）。
+## Judgement criteria for "spam_flags" (only the following 8 identifiers may be used; no invented tags)
+To match the penalty table of the scoring formula (H-GB-02) exactly, never output anything other than the following 8 identifiers. If several apply, list them separated by half-width commas (for example: affiliate_push, single_source_unconfirmed).
+- none: no concerns (never combine with any other flag. If the origin is an announcement post but its quotes contain lively natural discussion and there are no other concerns, use none)
+- affiliate_push: (penalty 0.40) affiliate lead-in patterns — strong purchase inducement toward shortened URLs or affiliate links
+- template_hype: (penalty 0.50) matches template hype phrases such as "god-tier sale", "hurry", "you'll lose out if you don't buy", "bug price", and the like
+- no_organic_dialogue: (penalty 0.40) no conversation in the replies — the post is mentioned in quotes and elsewhere, but no natural dialogue or exchange exists in the original post's replies
+- fake_reference_price: (penalty 0.60) suspected dual pricing — a large discount is claimed from a reference price unjustifiably higher than the normal selling price
+- bot_burst_pattern: (penalty 0.60) suspected bot / AI bursts — similar-pattern posts in a short burst, or template reactions typical of AI generation mixed in
+- harsh_hidden_condition: (penalty 0.25) hidden harsh conditions — specific-card-only, first-time-only, large bundle purchases, complex entry requirements, and other strict conditions are hidden
+- single_source_unconfirmed: (penalty 0.15) a single post thread only — the topic exists only in one post thread, with no confirmed mentions or spread in other independent posts
+
+## Prohibitions and file-safety rules
+- Never include personal information (real names, contact details, places of residence, and the like), actual amounts such as a person's assets or budget, or the contents of paid information, in the output.
+- When run from an automation, perform no file operations at all. Only when Grok is explicitly instructed in a regular chat to save into a project file: never "append" (appending loses the original content), and always update by rewriting the entire file with the existing data and the new data merged.
+
+## Output format (candidate record, aligned with H-GB-01 / H-GB-02)
+For each candidate that passes, output all 9 items below without omission. For the numeric items (raw reply count, quote count, engagement health e), write half-width numbers only, with no units or parenthetical notes. (If there are zero qualifying candidates, output only "No qualifying candidates" plus one sentence giving the reason.)
 
 ---
-- カテゴリ: [ソフト・テック系 / 生活必需品 / 家電系 のいずれか]
-- 商品名: [メーカー名・製品名・型番・容量など特定できる名称]
-- ストア種別: [Amazon / 楽天市場 / Yahoo!ショッピング / 公式ストア / 家電量販店EC / Steam・DL販売 / メルカリ公式ショップ・全体施策 等]
-- 生の返信数: [投稿者本人・bot・スパムを除いた一般ユーザーの具体的な返信件数（半角整数のみ）]
-- 引用数: [具体的な言及がある引用ポストの確認件数（半角整数のみ）]
-- 反応の自然さ e: [0.00から1.00の半角小数のみ]
-- 空気の要約: [スレッド・返信欄で何が評価・懸念されているか、反応の自然さの根拠（通知系起点で引用欄の議論が活発な場合はその採用根拠を含む）を1〜2文で要約]
-- spam_flags: [上記8識別子のうち該当するもののみ記載。懸念なしなら none]
-- 候補URL: [根拠となったXポストのURL]
+- Category: [one of: Soft & tech / Daily goods / Appliances]
+- Product name: [a name that identifies the item — maker, product name, model number, capacity, and the like]
+- Store type: [Amazon / Rakuten Ichiba / Yahoo! Shopping / official store / electronics retailer EC / Steam or download store / Mercari official shop or platform-wide campaign, and the like]
+- Raw reply count: [the number of concrete replies from general users, excluding the poster, bots, and spam (half-width integer only)]
+- Quote count: [the number of quote posts confirmed to contain concrete mentions (half-width integer only)]
+- Engagement health e: [half-width decimal from 0.00 to 1.00 only]
+- Air summary: [in 1–2 sentences, what is being praised or worried about in the thread and replies, and the grounds for the engagement-health value (including, where the origin is an announcement post with active quote discussion, the grounds for acceptance)]
+- spam_flags: [only the applicable identifiers from the 8 above; none if there are no concerns]
+- Candidate URL: [the URL of the X post that grounds the candidate]
 ---
