@@ -97,10 +97,14 @@ The verification engine is proven on the free plan. What it cannot do yet is bec
 
 *Coordination and verification of this build were assisted by Muse; Grok is the system's irreplaceable sensor.*
 
+### A note on language
+
+DealProof is built for Japanese users. The Skills and Project instructions registered in the Grok app are in Japanese, and the weekly digest the system produces is written in Japanese. Everything in this repository is provided in English for review: the Skills and the Project instructions are faithful English translations of the registered originals, and the scoring formula, criteria, and thresholds are unchanged.
+
 ### This repository
 
-- `skills/` — the three Skills exactly as registered in the Grok app (SKILL.md format): `sk01-air-scan` (X air scan), `sk02-deal-check` (sales-page verification and scoring inputs), `sk03-digest-edit` (weekly digest)
-- `project-instructions.md` — the Project's always-on instructions (routes consultation memos and scan results through sk01 → sk02)
+- `skills/` — English translations of the three Skills registered in the Grok app (SKILL.md format): `sk01-air-scan` (X air scan), `sk02-deal-check` (sales-page verification and scoring inputs), `sk03-digest-edit` (weekly digest)
+- `project-instructions.md` — the Project's always-on instructions, in English translation (routes consultation memos and scan results through sk01 → sk02)
 - `scorer.py` — the published scoring formula, deterministic and dependency-free. Run: `python3 scorer.py data/candidates.json out/scored.json`
 - `data/candidates.json` — recorded trial candidates (a worked example and the 2026-12-06 live trial)
 - `out/scored.json` — scored production examples (2026-12-07 and 2026-12-12 night scans)
